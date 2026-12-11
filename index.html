@@ -1,1869 +1,1409 @@
 <!DOCTYPE html>
-<html lang="ro" class="dark">
+<html lang="en" class="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KUANXSTORE — Free Fire, PUBG Mobile, 8 Ball Pool, Certificates & OFERTĂ SPECIALĂ</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rajdhani:wght@700;800&display=swap" rel="stylesheet">
-    <script>
-        if (window.tailwind) {
-            tailwind.config = {
-                darkMode: 'class',
-                theme: {
-                    extend: {
-                        fontFamily: {
-                            sans: ['Inter', 'sans-serif'],
-                            display: ['Rajdhani', 'sans-serif'],
-                        },
-                        colors: {
-                            obsidian: '#07070c',
-                            surface: '#101018',
-                            card: '#13131d',
-                            borderSubtle: '#222232',
-                            accent: '#6d65f8',
-                            accentHover: '#7c74ff',
-                            selectedBg: '#17162b',
-                        }
-                    }
-                }
-            };
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KUANXSTORE — Game Mods & Keys (@kuanxsell)</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            kx: {
+              bg: '#0b0c10',
+              surface: '#13151c',
+              surfaceHover: '#191c26',
+              border: '#222634',
+              accent: '#5865f2',
+              accentHover: '#4752c4',
+              pill: '#181b24'
+            }
+          }
         }
-    </script>
-    <style>
-        body {
-            background-color: #07070c;
-            color: #ffffff;
-            font-family: 'Inter', sans-serif;
-            -webkit-tap-highlight-color: transparent;
-            overflow-x: hidden;
-            margin: 0;
-        }
-
-        ::-webkit-scrollbar {
-            width: 6px;
-            height: 6px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #07070c;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #222232;
-            border-radius: 9999px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #6d65f8;
-        }
-
-        .game-card-art {
-            transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-        .game-card:hover .game-card-art {
-            transform: scale(1.05);
-        }
-
-        .duration-card {
-            transition: all 0.2s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-        .duration-card.selected {
-            border-color: #6d65f8;
-            background-color: #17162b;
-            box-shadow: 0 0 0 1px #6d65f8, 0 10px 26px -6px rgba(109, 101, 248, 0.32);
-        }
-
-        .btn-accent {
-            background: linear-gradient(135deg, #7c74ff 0%, #6d65f8 55%, #584ee8 100%);
-            box-shadow: 0 6px 20px rgba(109, 101, 248, 0.38);
-            transition: all 0.2s ease;
-        }
-        .btn-accent:hover {
-            background: linear-gradient(135deg, #8b84ff 0%, #7c74ff 55%, #655bf5 100%);
-            box-shadow: 0 8px 26px rgba(124, 116, 255, 0.52);
-            transform: translateY(-1px);
-        }
-
-        .fade-in {
-            animation: fadeIn 0.22s ease-out forwards;
-        }
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(5px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-    </style>
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #0b0c10;
+      color: #f3f4f6;
+      font-family: 'Inter', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0b0c10;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #262b3d;
+      border-radius: 9999px;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .glass-header {
+      background: rgba(11, 12, 16, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+  </style>
 </head>
-<body class="min-h-screen flex flex-col bg-[#07070c] text-white selection:bg-[#6d65f8] selection:text-white">
+<body class="min-h-screen flex flex-col antialiased selection:bg-indigo-500 selection:text-white">
 
-    <!-- ==================== TOP NAVIGATION BAR ==================== -->
-    <header class="sticky top-0 z-40 px-3 pt-3 sm:px-6 sm:pt-4">
-        <nav class="max-w-5xl mx-auto bg-[#101018]/95 backdrop-blur-md border border-[#222232] rounded-2xl px-3.5 py-2.5 sm:px-5 sm:py-3 flex items-center justify-between shadow-2xl">
-            <button type="button" onclick="navigateTo('games')" class="flex items-center text-left focus:outline-none group">
-                <span class="text-xl sm:text-2xl font-extrabold tracking-tight text-white">KUANXSTORE<span class="text-[#7c74ff] group-hover:animate-pulse">.</span></span>
-            </button>
+  <!-- Top Navigation Header -->
+  <header class="sticky top-0 z-40 glass-header border-b border-kx-border">
+    <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <button id="logoResetBtn" type="button" class="flex items-center gap-2 text-left cursor-pointer focus:outline-none">
+          <span class="font-extrabold text-lg sm:text-xl tracking-tight text-white">
+            KUANX<span class="text-indigo-400">STORE</span><span class="text-indigo-500">.</span>
+          </span>
+        </button>
+        <a href="https://t.me/kuanxsell" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-kx-surface border border-kx-border text-xs font-medium text-gray-300 hover:text-white transition-colors truncate">
+          <span class="w-4 h-4 rounded-full bg-gradient-to-tr from-indigo-500 to-purple-500 flex items-center justify-center text-[9px] font-bold text-white">K</span>
+          <span>@kuanxsell</span>
+        </a>
+      </div>
 
-            <div class="flex items-center gap-2 sm:gap-3">
-                <!-- Language Switcher -->
-                <div class="relative" id="langDropdownContainer">
-                    <button type="button" onclick="toggleLangDropdown(event)" class="flex items-center gap-1.5 bg-[#161622] hover:bg-[#1e1e2e] border border-[#27273b] text-gray-200 text-xs sm:text-sm font-medium px-3 py-2 rounded-xl transition-colors">
-                        <span id="currentLangLabel">RO</span>
-                        <svg class="w-3.5 h-3.5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-                        </svg>
-                    </button>
-                    <div id="langDropdownMenu" class="hidden absolute right-0 mt-2 w-32 bg-[#14141f] border border-[#27273b] rounded-xl shadow-2xl py-1 z-50 overflow-hidden">
-                        <button type="button" onclick="setLanguage('ro')" class="w-full text-left px-3.5 py-2 text-xs sm:text-sm hover:bg-[#222234] flex items-center justify-between text-gray-200">
-                            <span>Română</span>
-                            <span class="text-[10px] font-bold text-[#7c74ff]">RO</span>
-                        </button>
-                        <button type="button" onclick="setLanguage('en')" class="w-full text-left px-3.5 py-2 text-xs sm:text-sm hover:bg-[#222234] flex items-center justify-between text-gray-200">
-                            <span>English</span>
-                            <span class="text-[10px] font-bold text-gray-400">EN</span>
-                        </button>
-                    </div>
-                </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="langToggleBtn" type="button" class="flex items-center gap-1 px-3 py-2 rounded-xl bg-kx-surface hover:bg-kx-surfaceHover border border-kx-border text-xs font-bold text-gray-200 transition-colors cursor-pointer">
+          <span id="currentLangLabel">EN</span>
+          <svg class="w-3.5 h-3.5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
 
-                <!-- Browse Mods CTA -->
-                <button type="button" onclick="navigateTo('mods', 'all')" class="btn-accent text-white text-xs sm:text-sm font-semibold px-4 sm:px-5 py-2 sm:py-2.5 rounded-full whitespace-nowrap" data-i18n="browseMods">
-                    Vezi mod-uri
-                </button>
+        <button id="browseModsBtn" type="button" class="px-3.5 sm:px-4 py-2 rounded-xl bg-kx-accent hover:bg-kx-accentHover text-white text-xs sm:text-sm font-bold transition-all shadow-lg shadow-indigo-600/25 cursor-pointer">
+          Browse mods
+        </button>
+      </div>
+    </div>
+  </header>
 
-                <!-- Drawer Button -->
-                <button type="button" onclick="toggleDrawer(true)" aria-label="Meniu" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#161622] hover:bg-[#202030] border border-[#27273b] flex items-center justify-center text-gray-200 transition-colors">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7h16M4 12h16M4 17h16"/>
-                    </svg>
-                </button>
-            </div>
-        </nav>
-    </header>
+  <!-- Main Storefront Content -->
+  <main id="storefrontView" class="flex-1 max-w-5xl w-full mx-auto px-4 pt-5 pb-14">
 
-    <!-- ==================== SLIDE-OUT DRAWER MENU ==================== -->
-    <div id="drawerOverlay" onclick="toggleDrawer(false)" class="fixed inset-0 bg-black/75 z-50 hidden"></div>
-    <aside id="sideDrawer" class="fixed top-0 right-0 h-full w-72 sm:w-80 bg-[#0e0e16] border-l border-[#222232] z-50 transform translate-x-full transition-transform duration-300 ease-out flex flex-col justify-between p-5">
+    <!-- Mobile Sub-header -->
+    <div class="flex items-center justify-between mb-4 sm:hidden">
+      <a href="https://t.me/kuanxsell" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-semibold text-gray-300">
+        <span class="w-5 h-5 rounded-full bg-gradient-to-tr from-indigo-500 to-purple-500 flex items-center justify-center text-[10px] font-bold text-white">K</span>
+        <span>@kuanxsell</span>
+      </a>
+      <span class="text-[11px] font-medium text-emerald-400 flex items-center gap-1.5">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span>Instant delivery</span>
+      </span>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="relative mb-4">
+      <svg class="w-4 h-4 text-gray-400 absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+      </svg>
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search mods"
+        class="w-full pl-11 pr-4 py-3.5 rounded-2xl bg-kx-surface border border-kx-border text-sm text-white placeholder-gray-400 focus:outline-none focus:border-indigo-500 transition-colors"
+      />
+    </div>
+
+    <!-- Game Tabs -->
+    <div id="gameTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3">
+      <button type="button" data-game="All" class="game-tab active px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white text-black transition-all whitespace-nowrap cursor-pointer">
+        All
+      </button>
+      <button type="button" data-game="Free Fire" class="game-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-kx-pill text-gray-300 hover:text-white border border-kx-border transition-all whitespace-nowrap cursor-pointer">
+        Free Fire
+      </button>
+      <button type="button" data-game="8 Ball Pool" class="game-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-kx-pill text-gray-300 hover:text-white border border-kx-border transition-all whitespace-nowrap cursor-pointer">
+        8 Ball Pool
+      </button>
+    </div>
+
+    <!-- Platform & Stock Filter Row -->
+    <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-5 border-b border-kx-border">
+      <button type="button" data-platform="All" class="plat-tab active px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-black transition-all whitespace-nowrap cursor-pointer">
+        All platforms
+      </button>
+      <button type="button" data-platform="Android" class="plat-tab px-3.5 py-1.5 rounded-full text-xs font-semibold bg-kx-pill text-gray-300 hover:text-white border border-kx-border transition-all whitespace-nowrap cursor-pointer">
+        Android
+      </button>
+      <button type="button" data-platform="iOS" class="plat-tab px-3.5 py-1.5 rounded-full text-xs font-semibold bg-kx-pill text-gray-300 hover:text-white border border-kx-border transition-all whitespace-nowrap cursor-pointer">
+        iOS
+      </button>
+      <button type="button" id="inStockToggle" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-kx-pill text-gray-300 hover:text-white border border-kx-border transition-all whitespace-nowrap cursor-pointer">
+        In stock
+      </button>
+    </div>
+
+    <!-- Active Category Title & Summary -->
+    <div class="flex items-baseline justify-between mt-6 mb-4">
+      <div>
+        <h1 id="activeCategoryTitle" class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">All Mods</h1>
+        <p id="activeCategoryCount" class="text-xs sm:text-sm text-gray-400 mt-0.5">21 mods, from €2.50</p>
+      </div>
+    </div>
+
+    <!-- Dynamic Mod Sections Container -->
+    <div id="modsListContainer" class="space-y-8"></div>
+
+    <!-- Empty Filter State -->
+    <div id="emptyState" class="hidden text-center py-14 px-4 rounded-2xl bg-kx-surface border border-kx-border mt-4">
+      <p class="text-gray-300 font-semibold text-base">No mods found for this filter.</p>
+      <p class="text-gray-500 text-xs mt-1">Try resetting the platform or category filters.</p>
+      <button id="resetAllFiltersBtn" type="button" class="mt-4 px-4 py-2 rounded-xl bg-kx-accent text-white text-xs font-bold hover:bg-kx-accentHover transition-colors cursor-pointer">
+        Reset filters
+      </button>
+    </div>
+
+    <!-- Store Info Cards -->
+    <div class="mt-12 space-y-3">
+      <div class="p-4 rounded-2xl bg-kx-surface border border-kx-border flex items-start gap-3.5">
+        <div class="w-9 h-9 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 shrink-0 font-bold">
+          ✓
+        </div>
         <div>
-            <div class="flex items-center justify-between pb-5 border-b border-[#222232]">
-                <span class="text-xl font-extrabold tracking-tight text-white">KUANXSTORE<span class="text-[#7c74ff]">.</span></span>
-                <button type="button" onclick="toggleDrawer(false)" class="w-9 h-9 rounded-full bg-[#171724] hover:bg-[#222235] flex items-center justify-center text-gray-300">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                    </svg>
-                </button>
-            </div>
+          <h3 class="text-sm font-bold text-white">Instant delivery</h3>
+          <p class="text-xs text-gray-400 mt-0.5">Your key appears in My orders seconds after you pay.</p>
+        </div>
+      </div>
 
-            <div class="mt-6 space-y-1.5">
-                <button type="button" onclick="navigateTo('games'); toggleDrawer(false)" class="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-left text-gray-200 hover:bg-[#171724] hover:text-white font-medium transition-colors">
-                    <span class="text-[#7c74ff]">🏠</span>
-                    <span data-i18n="navHome">Acasă (Categorii)</span>
-                </button>
-                <button type="button" onclick="navigateTo('mods', 'all'); toggleDrawer(false)" class="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-left text-gray-200 hover:bg-[#171724] hover:text-white font-medium transition-colors">
-                    <span class="text-[#7c74ff]">📦</span>
-                    <span data-i18n="navAllMods">Toate Mod-urile</span>
-                </button>
-                <button type="button" onclick="navigateTo('reviews'); toggleDrawer(false)" class="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-left text-gray-200 hover:bg-[#171724] hover:text-white font-medium transition-colors">
-                    <span class="text-[#7c74ff]">⭐</span>
-                    <span data-i18n="navReviews">Recenzii (5★)</span>
-                </button>
-                <button type="button" onclick="openOrderLookup(); toggleDrawer(false)" class="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-left text-gray-200 hover:bg-[#171724] hover:text-white font-medium transition-colors">
-                    <span class="text-[#7c74ff]">🧾</span>
-                    <span data-i18n="navOrders">Comenzile Mele</span>
-                </button>
-                <a href="https://wa.me/40754574794?text=Salut%20KUANXSTORE!%20Am%20nevoie%20de%20suport." target="_blank" rel="noopener noreferrer" class="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-left text-emerald-400 hover:bg-[#171724] font-medium transition-colors">
-                    <span>💬</span>
-                    <span>WhatsApp: +40 754 574 794</span>
-                </a>
-            </div>
+      <div class="p-4 rounded-2xl bg-kx-surface border border-kx-border flex items-start gap-3.5">
+        <div class="w-9 h-9 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+          </svg>
+        </div>
+        <div>
+          <h3 class="text-sm font-bold text-white">Real support</h3>
+          <p class="text-xs text-gray-400 mt-0.5">Stuck? Message us on Telegram: <a href="https://t.me/kuanxsell" target="_blank" rel="noopener noreferrer" class="text-indigo-400 font-semibold hover:underline">@kuanxsell</a></p>
+        </div>
+      </div>
 
-            <div class="mt-7 pt-5 border-t border-[#222232]">
-                <p class="px-4 text-xs font-semibold uppercase tracking-wider text-gray-500 mb-3" data-i18n="categoriesTitle">Categorii</p>
-                <div class="space-y-1">
-                    <button type="button" onclick="navigateTo('mods', 'freefire'); toggleDrawer(false)" class="w-full flex items-center justify-between px-4 py-2 rounded-xl text-sm text-gray-300 hover:bg-[#171724]">
-                        <span>Free Fire</span>
-                        <span class="text-xs bg-purple-500/15 text-purple-300 px-2 py-0.5 rounded-full">15</span>
-                    </button>
-                    <button type="button" onclick="navigateTo('mods', 'pubg'); toggleDrawer(false)" class="w-full flex items-center justify-between px-4 py-2 rounded-xl text-sm text-gray-300 hover:bg-[#171724]">
-                        <span>PUBG Mobile</span>
-                        <span class="text-xs bg-red-500/15 text-red-300 px-2 py-0.5 rounded-full">8</span>
-                    </button>
-                    <button type="button" onclick="navigateTo('mods', '8ball'); toggleDrawer(false)" class="w-full flex items-center justify-between px-4 py-2 rounded-xl text-sm text-gray-300 hover:bg-[#171724]">
-                        <span>8 Ball Pool</span>
-                        <span class="text-xs bg-indigo-500/15 text-indigo-300 px-2 py-0.5 rounded-full">9</span>
-                    </button>
-                    <button type="button" onclick="navigateTo('mods', 'certificates'); toggleDrawer(false)" class="w-full flex items-center justify-between px-4 py-2 rounded-xl text-sm text-gray-300 hover:bg-[#171724]">
-                        <span>Certificates</span>
-                        <span class="text-xs bg-emerald-500/15 text-emerald-300 px-2 py-0.5 rounded-full">1</span>
-                    </button>
-                    <button type="button" onclick="navigateTo('mods', 'special'); toggleDrawer(false)" class="w-full flex items-center justify-between px-4 py-2 rounded-xl text-sm text-gray-300 hover:bg-[#171724]">
-                        <span data-i18n="specialOfferCat">OFERTĂ SPECIALĂ</span>
-                        <span class="text-xs bg-amber-500/15 text-amber-300 px-2 py-0.5 rounded-full">2</span>
-                    </button>
-                </div>
-            </div>
+      <div class="p-4 rounded-2xl bg-kx-surface border border-kx-border flex items-start gap-3.5">
+        <div class="w-9 h-9 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+          </svg>
+        </div>
+        <div>
+          <h3 class="text-sm font-bold text-white">Updates</h3>
+          <p class="text-xs text-gray-400 mt-0.5">Restocks and new versions in our channel: <a href="https://t.me/kuanxsell" target="_blank" rel="noopener noreferrer" class="text-indigo-400 font-semibold hover:underline">t.me/kuanxsell</a></p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Product Detail Modal ("Choose how long" + "You pay" + "Buy now") -->
+  <div id="productDetailModal" class="fixed inset-0 z-50 hidden bg-[#0b0c10]/95 backdrop-blur-md overflow-y-auto">
+    <div class="max-w-2xl mx-auto px-4 py-5 sm:py-8 min-h-screen flex flex-col">
+
+      <!-- Breadcrumb + Back Button -->
+      <div class="flex items-center justify-between gap-2 pb-4 border-b border-kx-border">
+        <div class="flex items-center gap-1.5 text-xs text-gray-400 truncate">
+          <button id="backToModsBtn" type="button" class="hover:text-white font-medium cursor-pointer">Mods</button>
+          <span>/</span>
+          <span id="detailBreadcrumbGame" class="text-gray-300">Free Fire</span>
+          <span>/</span>
+          <span id="detailBreadcrumbName" class="text-white font-semibold truncate">Drip Client (Non-root)</span>
         </div>
 
-        <div class="pt-4 border-t border-[#222232] flex items-center justify-between text-xs text-gray-500">
-            <span class="flex items-center gap-1.5">
-                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                <span data-i18n="allSystemsOnline">WhatsApp Direct Activ</span>
+        <button id="closeDetailBtn" type="button" class="px-3 py-1.5 rounded-xl bg-kx-surface hover:bg-kx-surfaceHover border border-kx-border text-xs font-semibold text-gray-200 flex items-center gap-1.5 cursor-pointer shrink-0">
+          <span>← Back</span>
+        </button>
+      </div>
+
+      <!-- Product Hero Card -->
+      <div class="mt-5 rounded-2xl bg-kx-surface border border-kx-border overflow-hidden">
+        <div id="detailBanner" class="h-36 sm:h-44 w-full relative flex items-center justify-center overflow-hidden"></div>
+
+        <div class="p-4 sm:p-6">
+          <div class="flex items-center gap-2 flex-wrap mb-2.5">
+            <span id="detailStockBadge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-400 border border-emerald-500/20">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> In stock
             </span>
-            <span>EUR (€)</span>
+            <span id="detailRecBadge" class="hidden px-2.5 py-1 rounded-full text-xs font-semibold bg-indigo-500/15 text-indigo-300 border border-indigo-500/25">
+              Recommended
+            </span>
+          </div>
+
+          <h2 id="detailTitle" class="text-2xl font-extrabold text-white tracking-tight">Drip Client (Non-root)</h2>
+
+          <p id="detailPlatformsLine" class="text-xs sm:text-sm text-gray-400 mt-1.5 flex items-center gap-2">
+            <span>📱</span>
+            <span>Runs on Android</span>
+          </p>
+
+          <!-- iOS Signing Certificate Box -->
+          <div id="detailIosBox" class="mt-4 p-3.5 rounded-xl bg-[#101422] border border-indigo-500/25">
+            <div class="text-xs font-bold text-white mb-1">iOS: certificate required</div>
+            <p class="text-xs text-gray-400 leading-relaxed">
+              This mod can only be installed on iPhone or iPad with a signing certificate. If you don't have one yet, get it first.
+            </p>
+            <a href="https://t.me/kuanxsell" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-indigo-400 hover:text-indigo-300 mt-2">
+              <span>Get a certificate</span>
+              <span>→</span>
+            </a>
+          </div>
+
+          <p id="detailDescription" class="text-xs sm:text-sm text-gray-300 leading-relaxed mt-4">
+            Choose your platform and duration. After verified payment, your license key and installation instructions are delivered immediately.
+          </p>
         </div>
-    </aside>
+      </div>
 
-    <!-- ==================== MAIN CONTENT AREA ==================== -->
-    <main id="appMain" class="flex-1 w-full max-w-5xl mx-auto px-3.5 sm:px-6 pt-5 pb-12"></main>
-
-    <!-- ==================== STORE OVERVIEW / FOOTER SECTION ==================== -->
-    <footer class="w-full border-t border-[#1b1b28] bg-[#090910] mt-auto">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10">
-            <!-- Brand & Owner/WhatsApp Contact Card -->
-            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-8 border-b border-[#1b1b28]">
-                <div>
-                    <div class="text-2xl font-extrabold tracking-tight text-white">KUANXSTORE<span class="text-[#7c74ff]">.</span></div>
-                    <p class="text-sm text-gray-400 mt-1 max-w-md" data-i18n="footerTagline">
-                        Mod-uri de joc și certificate iOS, livrate direct prin comandă rapidă pe WhatsApp.
-                    </p>
-                </div>
-
-                <a href="https://wa.me/40754574794?text=Salut%20KUANXSTORE!%20Vreau%20mai%20multe%20detalii." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3.5 bg-[#11111a] hover:bg-[#161622] border border-[#242436] hover:border-emerald-500/50 rounded-2xl px-4 py-3 transition-all self-start sm:self-auto">
-                    <div class="w-10 h-10 rounded-full bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-base shrink-0">
-                        WA
-                    </div>
-                    <div>
-                        <div class="text-sm font-bold text-white flex items-center gap-2">
-                            <span>+40 754 574 794</span>
-                            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                        </div>
-                        <div class="text-xs text-gray-400" data-i18n="ownerBadgeSub">Owner • WhatsApp Direct Support</div>
-                    </div>
-                </a>
-            </div>
-
-            <!-- 4 Columns: Shop, Your account, Help, Legal (Zero Telegram) -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-8 py-8 border-b border-[#1b1b28] text-sm">
-                <!-- Shop -->
-                <div>
-                    <h3 class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-3.5" data-i18n="colShop">Shop</h3>
-                    <ul class="space-y-2.5 text-gray-300">
-                        <li><button type="button" onclick="navigateTo('mods', 'all')" class="hover:text-white transition-colors" data-i18n="linkAllMods">All mods</button></li>
-                        <li><button type="button" onclick="navigateTo('mods', 'special')" class="hover:text-white transition-colors" data-i18n="specialOfferCat">OFERTĂ SPECIALĂ</button></li>
-                        <li><button type="button" onclick="navigateTo('mods', 'certificates')" class="hover:text-white transition-colors" data-i18n="linkCerts">Certificates</button></li>
-                        <li><button type="button" onclick="navigateTo('reviews')" class="hover:text-white transition-colors" data-i18n="linkReviews">Reviews</button></li>
-                    </ul>
-                </div>
-
-                <!-- Your account -->
-                <div>
-                    <h3 class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-3.5" data-i18n="colAccount">Your account</h3>
-                    <ul class="space-y-2.5 text-gray-300">
-                        <li><button type="button" onclick="openOrderLookup()" class="hover:text-white transition-colors" data-i18n="linkMyOrders">My orders</button></li>
-                        <li><a href="https://wa.me/40754574794?text=Salut!%20Doresc%20reset%20HWID%20pentru%20comanda%20mea%20la%20KUANXSTORE." target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors" data-i18n="linkResetHwid">Reset HWID</a></li>
-                    </ul>
-                </div>
-
-                <!-- Help (WhatsApp only) -->
-                <div>
-                    <h3 class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-3.5" data-i18n="colHelp">Help</h3>
-                    <ul class="space-y-2.5 text-gray-300">
-                        <li>
-                            <a href="https://wa.me/40754574794?text=Salut!%20Am%20nevoie%20de%20suport%20pe%20WhatsApp%20la%20KUANXSTORE." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300 font-medium transition-colors">
-                                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                                <span data-i18n="linkWaSupport">WhatsApp support</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://wa.me/40754574794?text=Salut!%20Vreau%20sa%20intru%20in%20grupul%20de%20clienti%20KUANXSTORE." target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors" data-i18n="linkWaChannel">WhatsApp updates</a>
-                        </li>
-                        <li>
-                            <a href="https://wa.me/40754574794?text=Salut!%20Intrebare%20despre%20metodele%20de%20plata%20(Transfer%20Bancar%2C%20Skrill%2C%20Paysafecard)." target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors" data-i18n="linkPaymentHelp">Payment methods</a>
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- Legal -->
-                <div>
-                    <h3 class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-3.5" data-i18n="colLegal">Legal</h3>
-                    <ul class="space-y-2.5 text-gray-300">
-                        <li><button type="button" onclick="showToast('Termeni KUANXSTORE: Comenzile se confirmă pe WhatsApp +40 754 574 794.')" class="hover:text-white transition-colors" data-i18n="linkTerms">Terms</button></li>
-                        <li><button type="button" onclick="showToast('Confidențialitate: Datele comenzii sunt folosite strict pentru livrare.')" class="hover:text-white transition-colors" data-i18n="linkPrivacy">Privacy</button></li>
-                        <li><button type="button" onclick="showToast('Garanție & Retur: Certificatele includ 1 an + 1 luna warranty conform pachetului.')" class="hover:text-white transition-colors" data-i18n="linkRefunds">Refunds & Warranty</button></li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Bottom Line -->
-            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500">
-                <div>© 2023–2026 KUANXSTORE · Prices in EUR · WhatsApp +40 754 574 794</div>
-                <a href="https://wa.me/40754574794" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-emerald-400 font-medium transition-colors">
-                    WhatsApp: +40 754 574 794
-                </a>
-            </div>
+      <!-- Duration Options -->
+      <div class="mt-6">
+        <div class="flex items-center justify-between mb-3">
+          <h3 id="chooseHowLongLabel" class="text-base sm:text-lg font-extrabold text-white">Choose how long</h3>
+          <span id="detailOptionsCount" class="text-xs font-medium text-gray-400">5 options</span>
         </div>
-    </footer>
 
-    <!-- ==================== CHECKOUT MODAL ==================== -->
-    <div id="checkoutModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
-        <div class="bg-[#11111a] border border-[#26263a] rounded-3xl w-full max-w-md p-6 shadow-2xl relative fade-in">
-            <button type="button" onclick="closeCheckoutModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-[#1a1a28] hover:bg-[#252538] flex items-center justify-center text-gray-400 hover:text-white transition-colors">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        <div id="detailOptionsGrid" class="grid grid-cols-2 gap-2.5 sm:gap-3"></div>
+      </div>
+
+      <!-- Bottom Checkout Bar -->
+      <div class="mt-6 pt-4 border-t border-kx-border sticky bottom-0 bg-[#0b0c10]/95 backdrop-blur-md pb-4">
+        <div class="p-4 rounded-2xl bg-kx-surface border border-kx-border flex items-center justify-between gap-4">
+          <div>
+            <div id="youPayLabel" class="text-xs text-gray-400">You pay</div>
+            <div class="flex items-baseline gap-2 mt-0.5">
+              <span id="detailTotalPrice" class="text-2xl sm:text-3xl font-extrabold text-white">€5.49</span>
+              <span id="detailStrikePrice" class="text-xs text-gray-500 line-through hidden">€75.00</span>
+            </div>
+            <div id="detailSelectedLabel" class="text-[11px] font-medium text-indigo-400 mt-0.5">
+              1 Day • Android
+            </div>
+          </div>
+
+          <button id="buyNowBtn" type="button" class="px-7 py-3.5 rounded-2xl bg-kx-accent hover:bg-kx-accentHover active:scale-[0.98] text-white font-extrabold text-sm sm:text-base transition-all shadow-lg shadow-indigo-600/30 cursor-pointer">
+            Buy now
+          </button>
+        </div>
+        <div class="flex items-center gap-1.5 text-[11px] text-gray-400 mt-2.5 px-1">
+          <span class="text-emerald-400 font-bold">✓</span>
+          <span>Your key is in My orders seconds after you pay.</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Payment & WhatsApp Checkout Modal -->
+  <div id="checkoutModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm overflow-y-auto">
+    <div class="bg-kx-surface border border-kx-border rounded-2xl w-full max-w-md p-5 sm:p-6 shadow-2xl my-auto">
+      <div class="flex items-center justify-between pb-3 border-b border-kx-border">
+        <div>
+          <h3 id="checkoutModalTitle" class="text-lg font-extrabold text-white">Checkout & Payment</h3>
+          <p id="checkoutSubtitle" class="text-[11px] text-gray-400 mt-0.5">Send prefilled order details via WhatsApp</p>
+        </div>
+        <button id="closeCheckoutBtn" type="button" class="p-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-gray-400 hover:text-white cursor-pointer">✕</button>
+      </div>
+
+      <div id="checkoutFormStep">
+        <!-- Order Summary -->
+        <div class="mt-4 p-3.5 rounded-xl bg-[#0e1017] border border-kx-border space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-gray-400">Order Summary</span>
+            <span id="checkoutGameBadge" class="text-[11px] font-bold text-indigo-400">Free Fire</span>
+          </div>
+          <div id="checkoutProductSummary" class="text-sm font-extrabold text-white">Drip Client (Non-root)</div>
+          <div class="flex items-center justify-between text-xs text-gray-300">
+            <span>Duration: <strong id="checkoutDurationText" class="text-white">1 Day</strong></span>
+            <span>Platform: <strong id="checkoutPlatformText" class="text-white">Android</strong></span>
+          </div>
+          <div class="flex items-center justify-between pt-2 border-t border-kx-border">
+            <span class="text-xs text-gray-400">Total to pay</span>
+            <span id="checkoutAmount" class="text-xl font-extrabold text-indigo-400">€5.49</span>
+          </div>
+        </div>
+
+        <!-- Delivery / Contact Field -->
+        <div class="mt-4">
+          <label for="buyerContactInput" class="block text-xs font-semibold text-gray-200 mb-1.5">
+            Delivery Email / Username / Telegram
+          </label>
+          <input
+            id="buyerContactInput"
+            type="text"
+            placeholder="e.g. @yourtelegram, player_tag or email@domain.com"
+            class="w-full px-3.5 py-2.5 rounded-xl bg-[#0e1017] border border-kx-border text-sm text-white placeholder-gray-500 focus:outline-none focus:border-indigo-500 transition-colors"
+          />
+          <p id="checkoutValidationMsg" class="hidden text-[11px] text-rose-400 mt-1.5 font-medium">
+            Please enter a valid email, username, or @Telegram handle for license delivery.
+          </p>
+        </div>
+
+        <!-- Payment Method Selection -->
+        <div class="mt-4">
+          <label class="block text-xs font-semibold text-gray-200 mb-1.5">Payment Method</label>
+          <div class="grid grid-cols-1 gap-2">
+            <button
+              type="button"
+              data-method="Paysafecard"
+              class="pay-method active w-full py-2.5 px-3.5 rounded-xl border border-indigo-500 bg-indigo-500/15 text-left flex items-center justify-between cursor-pointer transition-all"
+            >
+              <span class="text-xs font-bold text-white">Paysafecard</span>
+              <span class="text-[11px] font-semibold text-indigo-300">PIN / Voucher</span>
             </button>
-
-            <div id="checkoutStepForm">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 text-xs font-semibold mb-3">
-                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-                    <span data-i18n="waDirectBadge">Comandă Directă pe WhatsApp</span>
-                </div>
-                <h3 class="text-xl font-bold text-white" id="modalProductTitle">iPhone Certificate</h3>
-                <p class="text-sm text-gray-400 mt-0.5" id="modalProductMeta">Certificates • 1 an + 1 luna warranty</p>
-
-                <div class="mt-4 p-4 rounded-2xl bg-[#0a0a10] border border-[#222232] flex items-center justify-between">
-                    <span class="text-sm text-gray-400" data-i18n="totalToPay">Total de plată</span>
-                    <span class="text-2xl font-extrabold text-white" id="modalPrice">€24.99</span>
-                </div>
-
-                <form onsubmit="processWhatsAppOrder(event)" class="mt-4 space-y-4">
-                    <div>
-                        <label class="block text-xs font-medium text-gray-400 mb-1.5" data-i18n="emailLabel">Email sau Nickname / ID (opțional dar recomandat)</label>
-                        <input type="text" id="checkoutCustomerInfo" placeholder="ex: player@email.com / ID" class="w-full bg-[#0a0a10] border border-[#26263a] focus:border-[#7c74ff] rounded-xl px-4 py-3 text-sm text-white placeholder-gray-600 focus:outline-none transition-colors">
-                    </div>
-
-                    <div>
-                        <label class="block text-xs font-medium text-gray-400 mb-1.5" data-i18n="paymentMethod">Metodă de plată</label>
-                        <div class="grid grid-cols-3 gap-2">
-                            <button type="button" onclick="selectPayment('Transfer Bancar', this)" class="pay-method-btn border border-[#7c74ff] bg-[#17162b] rounded-xl py-2.5 px-2 text-xs font-semibold text-white flex flex-col items-center gap-1">
-                                <span>🏦</span>
-                                <span>Transfer Bancar</span>
-                            </button>
-                            <button type="button" onclick="selectPayment('Skrill', this)" class="pay-method-btn border border-[#26263a] bg-[#0a0a10] hover:border-gray-600 rounded-xl py-2.5 px-2 text-xs font-semibold text-gray-300 flex flex-col items-center gap-1">
-                                <span>💳</span>
-                                <span>Skrill</span>
-                            </button>
-                            <button type="button" onclick="selectPayment('Paysafecard', this)" class="pay-method-btn border border-[#26263a] bg-[#0a0a10] hover:border-gray-600 rounded-xl py-2.5 px-2 text-xs font-semibold text-gray-300 flex flex-col items-center gap-1">
-                                <span>🎟️</span>
-                                <span>Paysafecard</span>
-                            </button>
-                        </div>
-                    </div>
-
-                    <button type="submit" class="w-full btn-accent text-white font-bold py-3.5 rounded-full text-sm mt-2" data-i18n="confirmWaOrder">
-                        Cumpără & Trimite pe WhatsApp
-                    </button>
-                </form>
-            </div>
-
-            <div id="checkoutStepSuccess" class="hidden text-center py-2">
-                <div class="w-14 h-14 rounded-full bg-emerald-500/15 text-emerald-400 flex items-center justify-center mx-auto mb-3.5">
-                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
-                </div>
-                <h3 class="text-xl font-bold text-white" data-i18n="orderSentTitle">Comandă Generată pentru WhatsApp</h3>
-                <p class="text-xs text-gray-400 mt-1">Destinatar: <strong class="text-white">+40 754 574 794</strong></p>
-
-                <div class="mt-4 p-3.5 rounded-2xl bg-[#07070c] border border-[#6d65f8]/50 text-left">
-                    <div class="flex items-center justify-between text-xs text-gray-400 mb-1.5">
-                        <span>Order ID</span>
-                        <code id="generatedOrderId" class="font-mono font-bold text-[#9a93ff]">KXN-000000</code>
-                    </div>
-                    <pre id="orderMessagePreview" class="text-[11px] font-mono text-gray-200 whitespace-pre-wrap break-words bg-[#101018] p-2.5 rounded-xl border border-[#202030]"></pre>
-                    <button type="button" onclick="copyGeneratedMessage()" class="mt-2 w-full bg-[#191926] hover:bg-[#232334] text-gray-200 text-xs font-semibold py-2 rounded-xl transition-colors" data-i18n="copyMsgBtn">
-                        Copiază Mesajul Comenzii
-                    </button>
-                </div>
-
-                <a id="whatsappOrderHref" href="https://wa.me/40754574794" target="_blank" rel="noopener noreferrer" class="mt-3.5 w-full btn-accent text-white font-bold py-3 rounded-full text-sm flex items-center justify-center gap-2">
-                    <span data-i18n="openWaNow">Deschide WhatsApp (+40 754 574 794)</span>
-                </a>
-
-                <button type="button" onclick="closeCheckoutModal()" class="mt-2.5 w-full bg-[#181824] hover:bg-[#222232] text-white font-semibold py-2.5 rounded-full text-xs sm:text-sm transition-colors" data-i18n="doneBtn">
-                    Închide
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- ==================== ORDERS MODAL ==================== -->
-    <div id="lookupModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
-        <div class="bg-[#11111a] border border-[#26263a] rounded-3xl w-full max-w-md p-6 shadow-2xl relative fade-in">
-            <button type="button" onclick="closeLookupModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-[#1a1a28] hover:bg-[#252538] flex items-center justify-center text-gray-400 hover:text-white">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+            <button
+              type="button"
+              data-method="Bank Transfer"
+              class="pay-method w-full py-2.5 px-3.5 rounded-xl border border-kx-border bg-[#0e1017] text-left flex items-center justify-between cursor-pointer transition-all hover:border-gray-600"
+            >
+              <span class="text-xs font-semibold text-gray-200">Bank Transfer</span>
+              <span class="text-[11px] text-gray-400">IBAN / Instant Transfer</span>
             </button>
-            <h3 class="text-lg font-bold text-white" data-i18n="lookupTitle">Comenzile Tale</h3>
-            <p class="text-xs text-gray-400 mt-1" data-i18n="lookupSubtitle">După o comandă poți lăsa o recenzie pe pagina de Recenzii.</p>
-            <div id="savedOrdersList" class="mt-4 space-y-2.5 max-h-64 overflow-y-auto"></div>
+          </div>
+
+          <div id="paymentMethodNote" class="mt-2.5 p-2.5 rounded-xl bg-[#101320] border border-indigo-500/20 text-[11px] text-gray-300">
+            Pay using a Paysafecard PIN code; send details via WhatsApp for fast confirmation.
+          </div>
         </div>
+
+        <!-- Submit & Redirect to WhatsApp -->
+        <button
+          id="confirmOrderBtn"
+          type="button"
+          class="w-full mt-5 py-3.5 px-4 rounded-xl bg-kx-accent hover:bg-kx-accentHover text-white font-extrabold text-sm transition-all shadow-lg shadow-indigo-600/25 cursor-pointer flex items-center justify-center gap-2"
+        >
+          <span id="confirmOrderLabel">Continue to WhatsApp</span>
+        </button>
+      </div>
+
+      <!-- Post-Redirect Confirmation View -->
+      <div id="checkoutSuccessStep" class="hidden mt-4 space-y-4">
+        <div class="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-center">
+          <div class="w-10 h-10 rounded-full bg-emerald-500/20 text-emerald-400 font-extrabold flex items-center justify-center mx-auto text-base">
+            ✓
+          </div>
+          <h4 class="text-base font-extrabold text-white mt-2">WhatsApp Message Prepared</h4>
+          <p class="text-xs text-gray-300 mt-1">
+            Your order summary has been formatted for WhatsApp with all selected details.
+          </p>
+        </div>
+
+        <div class="p-3.5 rounded-xl bg-[#0e1017] border border-kx-border space-y-1.5 text-xs">
+          <div class="flex items-center justify-between">
+            <span class="text-gray-400">Order ID:</span>
+            <span id="receiptOrderId" class="font-mono font-bold text-indigo-300">KXS-000000</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-gray-400">Product:</span>
+            <span id="receiptProduct" class="font-semibold text-white text-right"></span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-gray-400">Duration & Platform:</span>
+            <span id="receiptMeta" class="font-semibold text-white text-right"></span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-gray-400">Delivery Contact:</span>
+            <span id="receiptContact" class="font-semibold text-emerald-300 text-right break-all"></span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-gray-400">Payment Method:</span>
+            <span id="receiptMethod" class="font-semibold text-white text-right"></span>
+          </div>
+          <div class="flex items-center justify-between pt-2 border-t border-kx-border">
+            <span class="text-gray-400">Total:</span>
+            <span id="receiptTotal" class="font-extrabold text-base text-indigo-400"></span>
+          </div>
+        </div>
+
+        <a
+          id="reopenWhatsappLink"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-extrabold transition-colors flex items-center justify-center"
+        >
+          Open WhatsApp Link
+        </a>
+
+        <button
+          id="doneCheckoutBtn"
+          type="button"
+          class="w-full py-2.5 px-3 rounded-xl bg-kx-accent hover:bg-kx-accentHover text-white text-xs font-bold transition-colors cursor-pointer"
+        >
+          Done
+        </button>
+      </div>
     </div>
+  </div>
 
-    <!-- ==================== TOAST NOTIFICATION ==================== -->
-    <div id="toastNotification" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2.5 bg-[#171724] border border-[#7c74ff]/60 text-white text-xs sm:text-sm font-medium px-4 py-3 rounded-full shadow-2xl max-w-[92vw]">
-        <span class="w-2 h-2 rounded-full bg-emerald-400 shrink-0"></span>
-        <span id="toastMessage" class="truncate">Notificare</span>
+  <!-- Toast Notification -->
+  <div id="toastBox" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-[#161926] border border-indigo-500/40 text-white px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3 max-w-xs">
+      <div class="w-7 h-7 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0 font-bold">✓</div>
+      <div>
+        <div id="toastTitle" class="text-xs font-bold text-white">Order Ready</div>
+        <div id="toastMsg" class="text-[11px] text-gray-300 mt-0.5">Opening WhatsApp with order details...</div>
+      </div>
     </div>
-
-    <!-- ==================== APPLICATION SCRIPT ==================== -->
-    <script>
-        (function () {
-            "use strict";
-
-            var WHATSAPP_NUMBER = "40754574794";
-
-            var translations = {
-                ro: {
-                    browseMods: "Vezi mod-uri",
-                    navHome: "Acasă (Categorii)",
-                    navAllMods: "Toate Mod-urile",
-                    navReviews: "Recenzii (5★)",
-                    navOrders: "Comenzile Mele",
-                    categoriesTitle: "Categorii",
-                    allSystemsOnline: "WhatsApp Direct Activ",
-                    backBtn: "Înapoi",
-                    allFilter: "Toate",
-                    fromPrice: "from",
-                    modsCount: "mods",
-                    modSingular: "mod",
-                    certSingular: "cert",
-                    offersCount: "offers",
-                    recommended: "Recommended",
-                    iosCertNote: "iOS needs a signing certificate",
-                    inStock: "In stock",
-                    onlyInStock: "Doar în stoc",
-                    sortFeatured: "Recomandate",
-                    sortPriceAsc: "Preț: Crescător",
-                    sortPriceDesc: "Preț: Descrescător",
-                    searchPlaceholder: "Caută mod, certificat sau ofertă...",
-                    noSearchResults: "Niciun rezultat găsit pentru filtrele selectate.",
-                    chooseHowLong: "Choose how long",
-                    optionsCount: "options",
-                    daySingular: "Day",
-                    daysPlural: "Days",
-                    perDay: "/ day",
-                    lessPerDay: "less per day than 1 Day",
-                    basePlanInfo: "Acces 24 ore • Comandă pe WhatsApp",
-                    certWarrantySub: "Garanție 12 + 1 luni",
-                    certWarrantyNote: "1 an + 1 luna warranty inclusă (€24.99)",
-                    permanentLabel: "Permanent",
-                    permanentSub: "Acces permanent fără expirare",
-                    permanentNote: "Licență permanentă • Livrare pe WhatsApp",
-                    buyNow: "Buy now",
-                    featuresTitle: "Detalii & Funcții",
-                    specialOfferCat: "OFERTĂ SPECIALĂ",
-                    waDirectBadge: "Comandă Directă pe WhatsApp",
-                    totalToPay: "Total de plată",
-                    emailLabel: "Email sau Nickname / ID (opțional)",
-                    paymentMethod: "Metodă de plată",
-                    confirmWaOrder: "Cumpără & Trimite pe WhatsApp",
-                    orderSentTitle: "Comandă Generată pentru WhatsApp",
-                    copyMsgBtn: "Copiază Mesajul Comenzii",
-                    openWaNow: "Deschide WhatsApp (+40 754 574 794)",
-                    doneBtn: "Închide",
-                    lookupTitle: "Comenzile Tale",
-                    lookupSubtitle: "După o comandă poți lăsa o recenzie pe pagina de Recenzii.",
-                    noOrdersYet: "Nu ai încă nicio comandă înregistrată. După cumpărare poți oferi recenzie!",
-                    footerTagline: "Mod-uri de joc și certificate iOS, livrate direct prin comandă rapidă pe WhatsApp.",
-                    ownerBadgeSub: "Owner • WhatsApp Direct Support",
-                    colShop: "Shop",
-                    colAccount: "Your account",
-                    colHelp: "Help",
-                    colLegal: "Legal",
-                    linkAllMods: "All mods",
-                    linkCerts: "Certificates",
-                    linkReviews: "Reviews (5★)",
-                    linkMyOrders: "My orders",
-                    linkResetHwid: "Reset HWID",
-                    linkWaSupport: "WhatsApp support",
-                    linkWaChannel: "WhatsApp updates",
-                    linkPaymentHelp: "Payment methods",
-                    linkTerms: "Terms",
-                    linkPrivacy: "Privacy",
-                    linkRefunds: "Refunds & Warranty",
-                    reviewsHeading: "Recenzii Clienți (5 Stele)",
-                    reviewsSubheading: "Poți oferi o recenzie doar după cumpărare (pe baza unei comenzi plasate).",
-                    afterPurchaseNotice: "Recenziile sunt disponibile după cumpărare. Plasează o comandă și revino aici pentru a lăsa recenzia ta de 5 stele.",
-                    writeReviewTitle: "Lasă o recenzie după cumpărare",
-                    selectPurchasedOrder: "Selectează comanda ta (după cumpărare)",
-                    noEligibleOrders: "Nu ai încă o comandă plasată. Cumpără un produs pentru a debloca recenzia după cumpărare.",
-                    reviewCommentLabel: "Comentariu scurt (ex: legit, super legit, livrat rapid)",
-                    submitReviewBtn: "Publică Recenzia (5★)"
-                },
-                en: {
-                    browseMods: "Browse mods",
-                    navHome: "Home (Categories)",
-                    navAllMods: "All Mods",
-                    navReviews: "Reviews (5★)",
-                    navOrders: "My Orders",
-                    categoriesTitle: "Categories",
-                    allSystemsOnline: "Direct WhatsApp Active",
-                    backBtn: "Back",
-                    allFilter: "All",
-                    fromPrice: "from",
-                    modsCount: "mods",
-                    modSingular: "mod",
-                    certSingular: "cert",
-                    offersCount: "offers",
-                    recommended: "Recommended",
-                    iosCertNote: "iOS needs a signing certificate",
-                    inStock: "In stock",
-                    onlyInStock: "In stock only",
-                    sortFeatured: "Featured",
-                    sortPriceAsc: "Price: Low to High",
-                    sortPriceDesc: "Price: High to Low",
-                    searchPlaceholder: "Search mod, certificate or offer...",
-                    noSearchResults: "No items matched your current filters.",
-                    chooseHowLong: "Choose how long",
-                    optionsCount: "options",
-                    daySingular: "Day",
-                    daysPlural: "Days",
-                    perDay: "/ day",
-                    lessPerDay: "less per day than 1 Day",
-                    basePlanInfo: "24h access • WhatsApp checkout",
-                    certWarrantySub: "12 + 1 months warranty",
-                    certWarrantyNote: "1 an + 1 luna warranty included (€24.99)",
-                    permanentLabel: "Permanent",
-                    permanentSub: "Lifetime / Permanent access",
-                    permanentNote: "Permanent license • WhatsApp delivery",
-                    buyNow: "Buy now",
-                    featuresTitle: "Details & Features",
-                    specialOfferCat: "OFERTĂ SPECIALĂ",
-                    waDirectBadge: "Direct WhatsApp Checkout",
-                    totalToPay: "Total amount",
-                    emailLabel: "Email or Nickname / ID (optional)",
-                    paymentMethod: "Payment method",
-                    confirmWaOrder: "Buy & Send on WhatsApp",
-                    orderSentTitle: "Order Ready for WhatsApp",
-                    copyMsgBtn: "Copy Order Message",
-                    openWaNow: "Open WhatsApp (+40 754 574 794)",
-                    doneBtn: "Close",
-                    lookupTitle: "Your Orders",
-                    lookupSubtitle: "After purchase you can leave a review on the Reviews page.",
-                    noOrdersYet: "No orders yet. You can leave a review after purchase!",
-                    footerTagline: "Game mods and iOS certificates with direct WhatsApp order checkout.",
-                    ownerBadgeSub: "Owner • WhatsApp Direct Support",
-                    colShop: "Shop",
-                    colAccount: "Your account",
-                    colHelp: "Help",
-                    colLegal: "Legal",
-                    linkAllMods: "All mods",
-                    linkCerts: "Certificates",
-                    linkReviews: "Reviews (5★)",
-                    linkMyOrders: "My orders",
-                    linkResetHwid: "Reset HWID",
-                    linkWaSupport: "WhatsApp support",
-                    linkWaChannel: "WhatsApp updates",
-                    linkPaymentHelp: "Payment methods",
-                    linkTerms: "Terms",
-                    linkPrivacy: "Privacy",
-                    linkRefunds: "Refunds & Warranty",
-                    reviewsHeading: "Customer Reviews (5 Stars)",
-                    reviewsSubheading: "Reviews can be submitted after purchase using a placed order.",
-                    afterPurchaseNotice: "Reviews can be given after purchase. Place an order first to unlock your post-purchase review.",
-                    writeReviewTitle: "Leave a Review After Purchase",
-                    selectPurchasedOrder: "Select your order (after purchase)",
-                    noEligibleOrders: "No placed order found yet. Buy an item first to submit a post-purchase review.",
-                    reviewCommentLabel: "Short feedback (e.g. legit, super legit, livrat rapid)",
-                    submitReviewBtn: "Post 5★ Review"
-                }
-            };
-
-            function encodeSvgUri(svgStr) {
-                return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svgStr.trim());
-            }
-
-            // Distinct SVG art for each of the 5 categories
-            var categoryArtMap = {
-                freefire: encodeSvgUri(
-                    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">' +
-                    '<defs><linearGradient id="c1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4c1d95"/><stop offset="60%" stop-color="#1d0b36"/><stop offset="100%" stop-color="#07070c"/></linearGradient></defs>' +
-                    '<rect width="480" height="300" fill="url(#c1)"/>' +
-                    '<polygon points="240,34 334,116 296,214 184,214 146,116" fill="none" stroke="#c084fc" stroke-width="3" opacity="0.55"/>' +
-                    '<path d="M240,64 L270,114 L240,164 L210,114 Z" fill="#e9d5ff" opacity="0.88"/>' +
-                    '<text x="240" y="256" text-anchor="middle" font-family="Rajdhani,sans-serif" font-weight="800" font-size="36" fill="#ffffff" opacity="0.22" letter-spacing="5">FREE FIRE</text>' +
-                    '</svg>'
-                ),
-                pubg: encodeSvgUri(
-                    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">' +
-                    '<defs><linearGradient id="c2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7f1d1d"/><stop offset="60%" stop-color="#26090d"/><stop offset="100%" stop-color="#07070c"/></linearGradient></defs>' +
-                    '<rect width="480" height="300" fill="url(#c2)"/>' +
-                    '<circle cx="240" cy="116" r="76" fill="none" stroke="#f87171" stroke-width="2.5" stroke-dasharray="9 6" opacity="0.6"/>' +
-                    '<circle cx="240" cy="116" r="42" fill="none" stroke="#fca5a5" stroke-width="2.5"/>' +
-                    '<line x1="146" y1="116" x2="334" y2="116" stroke="#f87171" stroke-width="2" opacity="0.7"/>' +
-                    '<line x1="240" y1="26" x2="240" y2="206" stroke="#f87171" stroke-width="2" opacity="0.7"/>' +
-                    '<text x="240" y="256" text-anchor="middle" font-family="Rajdhani,sans-serif" font-weight="800" font-size="36" fill="#ffffff" opacity="0.22" letter-spacing="5">PUBG MOBILE</text>' +
-                    '</svg>'
-                ),
-                "8ball": encodeSvgUri(
-                    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">' +
-                    '<defs><linearGradient id="c3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#312e81"/><stop offset="60%" stop-color="#131029"/><stop offset="100%" stop-color="#07070c"/></linearGradient></defs>' +
-                    '<rect width="480" height="300" fill="url(#c3)"/>' +
-                    '<line x1="85" y1="208" x2="395" y2="48" stroke="#a78bfa" stroke-width="3" stroke-dasharray="8 8" opacity="0.7"/>' +
-                    '<circle cx="240" cy="116" r="54" fill="#090912" stroke="#818cf8" stroke-width="3"/>' +
-                    '<circle cx="240" cy="116" r="22" fill="#ffffff"/>' +
-                    '<text x="240" y="124" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="24" fill="#07070c">8</text>' +
-                    '<text x="240" y="256" text-anchor="middle" font-family="Rajdhani,sans-serif" font-weight="800" font-size="36" fill="#ffffff" opacity="0.22" letter-spacing="5">8 BALL POOL</text>' +
-                    '</svg>'
-                ),
-                certificates: encodeSvgUri(
-                    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">' +
-                    '<defs><linearGradient id="c4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#065f46"/><stop offset="60%" stop-color="#071e19"/><stop offset="100%" stop-color="#07070c"/></linearGradient></defs>' +
-                    '<rect width="480" height="300" fill="url(#c4)"/>' +
-                    '<rect x="135" y="56" width="76" height="76" rx="20" fill="#062e23" stroke="#34d399" stroke-width="2.5"/>' +
-                    '<rect x="202" y="76" width="76" height="76" rx="20" fill="#072842" stroke="#38bdf8" stroke-width="2.5"/>' +
-                    '<rect x="269" y="56" width="76" height="76" rx="20" fill="#1e1b4b" stroke="#a78bfa" stroke-width="2.5"/>' +
-                    '<path d="M225,115 L236,126 L257,103" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>' +
-                    '<text x="240" y="256" text-anchor="middle" font-family="Rajdhani,sans-serif" font-weight="800" font-size="34" fill="#ffffff" opacity="0.22" letter-spacing="4">CERTIFICATES</text>' +
-                    '</svg>'
-                ),
-                special: encodeSvgUri(
-                    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">' +
-                    '<defs><linearGradient id="c5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#78350f"/><stop offset="50%" stop-color="#3b0764"/><stop offset="100%" stop-color="#07070c"/></linearGradient></defs>' +
-                    '<rect width="480" height="300" fill="url(#c5)"/>' +
-                    '<polygon points="240,42 268,94 326,102 283,142 294,200 240,172 186,200 197,142 154,102 212,94" fill="#fbbf24" opacity="0.25" stroke="#fcd34d" stroke-width="2.5"/>' +
-                    '<text x="240" y="124" text-anchor="middle" font-family="Rajdhani,sans-serif" font-weight="800" font-size="26" fill="#fef08a">PERMANENT</text>' +
-                    '<text x="240" y="256" text-anchor="middle" font-family="Rajdhani,sans-serif" font-weight="800" font-size="32" fill="#ffffff" opacity="0.22" letter-spacing="3">OFERTĂ SPECIALĂ</text>' +
-                    '</svg>'
-                )
-            };
-
-            // Unique SVG art generator for every single item
-            function createItemArt(idx, label, bgHex, accentHex, trimHex, motif) {
-                var geo = "";
-                if (motif === "diamond") {
-                    geo = '<polygon points="90,32 134,80 90,128 46,80" fill="' + accentHex + '" fill-opacity="0.22" stroke="' + accentHex + '" stroke-width="2.5"/>' +
-                          '<polygon points="90,52 114,80 90,108 66,80" fill="' + trimHex + '" fill-opacity="0.9"/>';
-                } else if (motif === "crown") {
-                    geo = '<path d="M46,104 L54,54 L76,82 L90,46 L104,82 L126,54 L134,104 Z" fill="' + accentHex + '" fill-opacity="0.32" stroke="' + accentHex + '" stroke-width="2.5"/>' +
-                          '<circle cx="90" cy="84" r="8" fill="' + trimHex + '"/>';
-                } else if (motif === "crosshair") {
-                    geo = '<circle cx="90" cy="80" r="38" fill="none" stroke="' + accentHex + '" stroke-width="2" stroke-dasharray="6 4"/>' +
-                          '<circle cx="90" cy="80" r="15" fill="none" stroke="' + trimHex + '" stroke-width="2.5"/>' +
-                          '<line x1="38" y1="80" x2="142" y2="80" stroke="' + accentHex + '" stroke-width="2"/>' +
-                          '<line x1="90" y1="28" x2="90" y2="132" stroke="' + accentHex + '" stroke-width="2"/>';
-                } else if (motif === "shield") {
-                    geo = '<path d="M90,34 L128,50 L122,94 C118,114 104,126 90,132 C76,126 62,114 58,94 L52,50 Z" fill="' + accentHex + '" fill-opacity="0.25" stroke="' + accentHex + '" stroke-width="2.5"/>' +
-                          '<path d="M76,82 L86,92 L106,70" fill="none" stroke="' + trimHex + '" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>';
-                } else if (motif === "bolt") {
-                    geo = '<polygon points="98,32 62,86 88,86 80,132 118,76 92,76" fill="' + trimHex + '" stroke="' + accentHex + '" stroke-width="2"/>';
-                } else if (motif === "ball") {
-                    geo = '<circle cx="90" cy="80" r="40" fill="#07070c" stroke="' + accentHex + '" stroke-width="2.5"/>' +
-                          '<circle cx="90" cy="80" r="16" fill="' + trimHex + '"/>' +
-                          '<text x="90" y="86" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="16" fill="#07070c">' + ((idx % 8) + 1) + '</text>';
-                } else {
-                    geo = '<rect x="52" y="42" width="76" height="76" rx="18" transform="rotate(' + ((idx * 17) % 45) + ' 90 80)" fill="' + accentHex + '" fill-opacity="0.22" stroke="' + trimHex + '" stroke-width="2.5"/>' +
-                          '<circle cx="90" cy="80" r="11" fill="' + accentHex + '"/>';
-                }
-
-                var safeTag = String(label || "KUANX").replace(/[<>&"]/g, "").slice(0, 9).toUpperCase();
-
-                return encodeSvgUri(
-                    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 190">' +
-                    '<defs><linearGradient id="itemGrad' + idx + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="' + bgHex + '"/><stop offset="100%" stop-color="#07070c"/></linearGradient></defs>' +
-                    '<rect width="180" height="190" fill="url(#itemGrad' + idx + ')"/>' +
-                    '<circle cx="90" cy="80" r="56" fill="' + accentHex + '" opacity="0.14"/>' +
-                    geo +
-                    '<rect x="14" y="144" width="152" height="32" rx="10" fill="#0c0c14" fill-opacity="0.9" stroke="' + accentHex + '" stroke-opacity="0.5" stroke-width="1.2"/>' +
-                    '<text x="90" y="165" text-anchor="middle" font-family="Rajdhani,sans-serif" font-weight="800" font-size="17" fill="#ffffff" letter-spacing="1">' + safeTag + '</text>' +
-                    '</svg>'
-                );
-            }
-
-            // Pricing helper: 1 Day = base + 3.00 EUR, then +4.00 EUR per tier up to 30 Days
-            function buildModTiers(basePrice) {
-                var d1 = Number((Number(basePrice) + 3.0).toFixed(2));
-                return [
-                    { days: 1, price: Number(d1.toFixed(2)) },
-                    { days: 3, price: Number((d1 + 4.0).toFixed(2)) },
-                    { days: 7, price: Number((d1 + 8.0).toFixed(2)) },
-                    { days: 15, price: Number((d1 + 12.0).toFixed(2)) },
-                    { days: 30, price: Number((d1 + 16.0).toFixed(2)) }
-                ];
-            }
-
-            var categoriesData = [
-                { id: "freefire", name: "Free Fire", count: 15, countKey: "modsCount", minPrice: "€3.50" },
-                { id: "pubg", name: "PUBG Mobile", count: 8, countKey: "modsCount", minPrice: "€6.49" },
-                { id: "8ball", name: "8 Ball Pool", count: 9, countKey: "modsCount", minPrice: "€4.49" },
-                { id: "certificates", name: "Certificates", count: 1, countKey: "certSingular", minPrice: "€24.99" },
-                { id: "special", name: "OFERTĂ SPECIALĂ", count: 2, countKey: "offersCount", minPrice: "€20.00" }
-            ];
-
-            var productsData = [
-                // 1) Free Fire (15 mods)
-                {
-                    id: "ff-drip-client",
-                    gameId: "freefire",
-                    gameName: "Free Fire",
-                    title: "Drip Client (Non-root)",
-                    platformLabel: "Free Fire · Android",
-                    needsCert: false,
-                    recommended: false,
-                    inStock: true,
-                    artUrl: createItemArt(1, "DRIP CLT", "#2e1065", "#c084fc", "#f3e8ff", "diamond"),
-                    features: ["Aimbot FOV & Smooth", "ESP Line / Box / Skeleton", "Anti-Ban Safe Bypass", "Non-root Android"],
-                    durations: buildModTiers(5.99) // 1d 8.99, 3d 12.99, 7d 16.99, 15d 20.99, 30d 24.99
-                },
-                {
-                    id: "ff-ultima",
-                    gameId: "freefire",
-                    gameName: "Free Fire",
-                    title: "Ultima",
-                    platformLabel: "Free Fire · iOS",
-                    needsCert: true,
-                    recommended: false,
-                    inStock: true,
-                    artUrl: createItemArt(2, "ULTIMA", "#1e1b4b", "#818cf8", "#e0e7ff", "crown"),
-                    features: ["iOS Mod Menu", "Aimbot & ESP Visuals", "Needs signing certificate", "Smooth iOS performance"],
-                    durations: buildModTiers(4.49)
-                },
-                {
-                    id: "ff-drip-wire",
-                    gameId: "freefire",
-                    gameName: "Free Fire",
-                    title: "Drip Wire (Non-root)",
-                    platformLabel: "Free Fire · Android, iOS",
-                    needsCert: true,
-                    recommended: true,
-                    inStock: true,
-                    artUrl: createItemArt(3, "DRIP WIRE", "#3b0764", "#e879f9", "#fae8ff", "bolt"),
-                    features: ["Recommended Mod", "Android & iOS support", "iOS needs a signing certificate", "Fast activation"],
-                    durations: buildModTiers(0.69)
-                },
-                {
-                    id: "ff-migul-monite-pro",
-                    gameId: "freefire",
-                    gameName: "Free Fire",
-                    title: "Migul-Monite Pro",
-                    platformLabel: "Free Fire · iOS",
-                    needsCert: true,
-                    recommended: false,
-                    inStock: true,
-                    artUrl: createItemArt(4, "MIGUL PRO", "#451a03", "#fbbf24", "#fef3c7", "crown"),
-                    features: ["iOS Pro Edition", "Precision aim & visuals", "iOS needs a signing certificate", "Direct IPA installation"],
-                    durations: buildModTiers(3.49)
-                },
-                {
-                    id: "ff-aim",
-                    gameId: "freefire",
-                    gameName: "Free Fire",
-                    title: "Aim (Non-root)",
-                    platformLabel: "Free Fire · Android, iOS",
-                    needsCert: true,
-                    recommended: false,
-                    inStock: true,
-                    artUrl: createItemArt(5, "AIM MOD", "#450a0a", "#f87171", "#fee2e2", "crosshair"),
-                    features: ["Aim assist & target lock", "Android & iOS support", "iOS needs a signing certificate", "Low overhead"],
-                    durations: buildModTiers(0.99)
-                },
-                {
-                    id: "ff-angry-mod",
-                    gameId: "freefire",
-                    gameName: "Free Fire",
-                    title: "Angry Mod (Root)",
-                    platformLabel: "Free Fire · Android",
-                    needsCert: false,
-                    recommended: false,
-                    inStock: true,
-                    artUrl: createItemArt(6, "ANGRY RT", "#2e1065", "#a855f7", "#f3e8ff", "shield"),
-                    features: ["Root Android Mod", "Kernel protection", "Full ESP & aim features", "Instant delivery"],
-                    durations: buildModTiers(1.25)
-                },
-                {
-                    id: "ff-br-mods",
-                    gameId: "freefire",
-                    gameName: "Free Fire",
-                    title: "BR Mods (Root / Non-root)",
-                    platformLabel: "Free Fire · Android",
-                    needsCert: false,
-                    recommended: false,
-                    inStock: true,
-                    artUrl: createItemArt(7, "BR MODS", "#0c4a6e", "#38bdf8", "#e0f2fe", "diamond"),
-                    features: ["Works on Root & Non-root", "Battle Royale & Clash Squad", "ESP & aim configuration", "Android compatible"],
-                    durations: buildModTiers(1.09)
-                },
-                {
-                    id: "ff-phantom",
-                    gameId: "freefire",
-                    gameName: "Free Fire",
-                    title: "Phantom (Non-root)",
-                    platformLabel: "Free Fire · Android, iOS",
-                    needsCert: true,
-                    recommended: true,
-                    inStock: true,
-                    artUrl: createItemArt(8, "PHANTOM", "#422006", "#f59e0b", "#fef9c3", "geo"),
-                    features: ["Recommended Mod", "Android & iOS support", "iOS needs a signing certificate", "Clean performance"],
-                    durations: buildModTiers(0.69)
-                },
-                {
-                    id: "ff-velora",
-                    gameId: "freefire",
-                    gameName: "Free Fire",
-                    title: "Velora",
-                    platformLabel: "Free Fire · iOS",
-                    needsCert: true,
-                    recommended: false,
-                    inStock: true,
-                    artUrl: createItemArt(9, "VELORA", "#3b0764", "#c084fc", "#f5d0fe", "bolt"),
-                    features: ["iOS Mod Suite", "Aim & ESP tools", "iOS needs a signing certificate", "Smooth frame rate"],
-                    durations: buildModTiers(2.99)
-                },
-                {
-                    id: "ff-vyrtx",
-                    gameId: "freefire",
-                    gameName: "Free Fire",
-                    title: "Vyrtx (Non-root)",
-                    platformLabel: "Free Fire · Android, iOS",
-                    needsCert: true,
-                    recommended: false,
-                    inStock: true,
-                    artUrl: createItemArt(10, "VYRTX", "#4c0519", "#fb7185", "#ffe4e6", "crosshair"),
-                    features: ["Non-root support", "Android & iOS compatible", "iOS needs a signing certificate", "Quick setup"],
-                    durations: buildModTiers(0.99)
-                },
-                {
-                    id: "ff-xreg",
-                    gameId: "freefire",
-                    gameName: "Free Fire",
-                    title: "XREG (Non-root)",
-                    platformLabel: "Free Fire · Android, iOS",
-                    needsCert: true,
-                    recommended: false,
-                    inStock: true,
-                    artUrl: createItemArt(11, "XREG", "#172554", "#60a5fa", "#dbeafe", "bolt"),
-                    features: ["Regedit & aim tuning", "Android & iOS support", "iOS needs a signing certificate", "Lightweight"],
-                    durations: buildModTiers(0.59)
-                },
-                {
-                    id: "ff-fluorite-magic",
-                    gameId: "freefire",
-                    gameName: "Free Fire",
-                    title: "Fluorite Magic",
-                    platformLabel: "Free Fire · iOS",
-                    needsCert: true,
-                    recommended: false,
-                    inStock: true,
-                    artUrl: createItemArt(12, "FLUORITE", "#083344", "#22d3ee", "#cffafe", "diamond"),
-                    features: ["iOS Magic Edition", "ESP & aim features", "iOS needs a signing certificate", "Stable iOS build"],
-                    durations: buildModTiers(4.49)
-                },
-                {
-                    id: "ff-nex-wire",
-                    gameId: "freefire",
-                    gameName: "Free Fire",
-                    title: "NEX Wire (Non-root)",
-                    platformLabel: "Free Fire · Android, iOS",
-                    needsCert: true,
-                    recommended: false,
-                    inStock: true,
-                    artUrl: createItemArt(13, "NEX WIRE", "#450a0a", "#ef4444", "#fecaca", "geo"),
-                    features: ["Android & iOS support", "iOS needs a signing certificate", "1d €3.50 • 3d €7.50 • 7d €11.50", "15d €15.50 • 30d €19.50"],
-                    durations: buildModTiers(0.50) // 1d 3.50, 3d 7.50, 7d 11.50, 15d 15.50, 30d 19.50
-                },
-                {
-                    id: "ff-vintage-ipa",
-                    gameId: "freefire",
-                    gameName: "Free Fire",
-                    title: "Vintage IPA",
-                    platformLabel: "Free Fire · iOS",
-                    needsCert: true,
-                    recommended: false,
-                    inStock: true,
-                    artUrl: createItemArt(14, "VINTAGE", "#3f0816", "#f43f5e", "#ffe4e6", "shield"),
-                    features: ["iOS IPA package", "iOS needs a signing certificate", "Direct certificate signing", "Instant WhatsApp order"],
-                    durations: buildModTiers(3.49)
-                },
-                {
-                    id: "ff-xhax-zygisk",
-                    gameId: "freefire",
-                    gameName: "Free Fire",
-                    title: "Xhax Zygisk (Root)",
-                    platformLabel: "Free Fire · Android",
-                    needsCert: false,
-                    recommended: false,
-                    inStock: true,
-                    artUrl: createItemArt(15, "XHAX ZYG", "#2e1065", "#c084fc", "#f3e8ff", "shield"),
-                    features: ["Zygisk Root module", "Android protection", "ESP & aim assist", "Fast activation"],
-                    durations: buildModTiers(1.99)
-                },
-
-                // 2) PUBG Mobile (8 mods, all Recommended)
-                {
-                    id: "pubg-apis-kernel",
-                    gameId: "pubg",
-                    gameName: "PUBG Mobile",
-                    title: "Apis Kernel (Root) + PUBG Flash",
-                    platformLabel: "PUBG Mobile · Android",
-                    needsCert: false,
-                    recommended: true,
-                    inStock: true,
-                    artUrl: createItemArt(16, "APIS KR", "#450a0a", "#f87171", "#fee2e2", "crown"),
-                    features: ["Recommended", "Root Android + PUBG Flash", "ESP & bullet tracking", "High stability"],
-                    durations: buildModTiers(3.49)
-                },
-                {
-                    id: "pubg-cloud",
-                    gameId: "pubg",
-                    gameName: "PUBG Mobile",
-                    title: "Cloud",
-                    platformLabel: "PUBG Mobile · iOS",
-                    needsCert: true,
-                    recommended: true,
-                    inStock: true,
-                    artUrl: createItemArt(17, "CLOUD IOS", "#451a03", "#fbbf24", "#fef3c7", "shield"),
-                    features: ["Recommended", "PUBG Mobile iOS", "iOS needs a signing certificate", "Aim & ESP visuals"],
-                    durations: buildModTiers(5.49)
-                },
-                {
-                    id: "pubg-overload-bypass",
-                    gameId: "pubg",
-                    gameName: "PUBG Mobile",
-                    title: "Overload Bypass (Non-root)",
-                    platformLabel: "PUBG Mobile · Android",
-                    needsCert: false,
-                    recommended: true,
-                    inStock: true,
-                    artUrl: createItemArt(18, "OVERLOAD", "#172554", "#60a5fa", "#dbeafe", "bolt"),
-                    features: ["Recommended", "Non-root Android bypass", "ESP & aim features", "Clean performance"],
-                    durations: buildModTiers(4.49)
-                },
-                {
-                    id: "pubg-king-flash",
-                    gameId: "pubg",
-                    gameName: "PUBG Mobile",
-                    title: "King + PUBG Flash",
-                    platformLabel: "PUBG Mobile · iOS",
-                    needsCert: true,
-                    recommended: true,
-                    inStock: true,
-                    artUrl: createItemArt(19, "KING IOS", "#3b0764", "#c084fc", "#f3e8ff", "crown"),
-                    features: ["Recommended", "King + PUBG Flash iOS", "iOS needs a signing certificate", "Smooth visuals"],
-                    durations: buildModTiers(4.49)
-                },
-                {
-                    id: "pubg-contra-pro",
-                    gameId: "pubg",
-                    gameName: "PUBG Mobile",
-                    title: "Contra Pro (Non-root)",
-                    platformLabel: "PUBG Mobile · Android",
-                    needsCert: false,
-                    recommended: true,
-                    inStock: true,
-                    artUrl: createItemArt(20, "CONTRA", "#450a0a", "#ef4444", "#fecaca", "crosshair"),
-                    features: ["Recommended", "Non-root Android", "Aimbot & ESP suite", "Instant order on WhatsApp"],
-                    durations: buildModTiers(3.49)
-                },
-                {
-                    id: "pubg-king-mods",
-                    gameId: "pubg",
-                    gameName: "PUBG Mobile",
-                    title: "King Mods (Non-root)",
-                    platformLabel: "PUBG Mobile · Android",
-                    needsCert: false,
-                    recommended: true,
-                    inStock: true,
-                    artUrl: createItemArt(21, "KING MOD", "#0c4a6e", "#38bdf8", "#e0f2fe", "crown"),
-                    features: ["Recommended", "Non-root Android", "ESP & recoil control", "Reliable updates"],
-                    durations: buildModTiers(4.49)
-                },
-                {
-                    id: "pubg-oasis",
-                    gameId: "pubg",
-                    gameName: "PUBG Mobile",
-                    title: "Oasis",
-                    platformLabel: "PUBG Mobile · iOS",
-                    needsCert: true,
-                    recommended: true,
-                    inStock: true,
-                    artUrl: createItemArt(22, "OASIS IOS", "#2e1065", "#a855f7", "#f3e8ff", "diamond"),
-                    features: ["Recommended", "PUBG Mobile iOS", "iOS needs a signing certificate", "Full visual suite"],
-                    durations: buildModTiers(5.49)
-                },
-                {
-                    id: "pubg-obsidian-bypass",
-                    gameId: "pubg",
-                    gameName: "PUBG Mobile",
-                    title: "Obsidian Bypass (Non-root)",
-                    platformLabel: "PUBG Mobile · Android",
-                    needsCert: false,
-                    recommended: true,
-                    inStock: true,
-                    artUrl: createItemArt(23, "OBSIDIAN", "#1e1b4b", "#818cf8", "#e0e7ff", "shield"),
-                    features: ["Recommended", "Non-root Android bypass", "ESP & aim assist", "Fast setup"],
-                    durations: buildModTiers(4.49)
-                },
-
-                // 3) 8 Ball Pool (9 mods)
-                {
-                    id: "8bp-ninja-engine",
-                    gameId: "8ball",
-                    gameName: "8 Ball Pool",
-                    title: "Ninja Engine (Non-root & iOS)",
-                    platformLabel: "8 Ball Pool · Android, iOS",
-                    needsCert: true,
-                    recommended: true,
-                    inStock: true,
-                    artUrl: createItemArt(24, "NINJA 8BP", "#2e1065", "#c084fc", "#ffffff", "ball"),
-                    features: ["Recommended", "Non-root Android & iOS", "iOS needs a signing certificate", "Guideline & bank lines"],
-                    durations: buildModTiers(4.99)
-                },
-                {
-                    id: "8bp-eg-fluorite",
-                    gameId: "8ball",
-                    gameName: "8 Ball Pool",
-                    title: "EG Fluorite",
-                    platformLabel: "8 Ball Pool · iOS",
-                    needsCert: true,
-                    recommended: true,
-                    inStock: true,
-                    artUrl: createItemArt(25, "EG FLUO", "#3b0764", "#e879f9", "#ffffff", "diamond"),
-                    features: ["Recommended", "8 Ball Pool iOS", "iOS needs a signing certificate", "Accurate guidelines"],
-                    durations: buildModTiers(1.49)
-                },
-                {
-                    id: "8bp-lynx-nonroot",
-                    gameId: "8ball",
-                    gameName: "8 Ball Pool",
-                    title: "Lynx (Non-root)",
-                    platformLabel: "8 Ball Pool · Android",
-                    needsCert: false,
-                    recommended: true,
-                    inStock: true,
-                    artUrl: createItemArt(26, "LYNX DRD", "#450a0a", "#f87171", "#ffffff", "ball"),
-                    features: ["Recommended", "Non-root Android", "Cushion & aim lines", "Smooth play"],
-                    durations: buildModTiers(2.49)
-                },
-                {
-                    id: "8bp-eg-ninja",
-                    gameId: "8ball",
-                    gameName: "8 Ball Pool",
-                    title: "EG Ninja",
-                    platformLabel: "8 Ball Pool · iOS",
-                    needsCert: true,
-                    recommended: true,
-                    inStock: true,
-                    artUrl: createItemArt(27, "EG NINJA", "#312e81", "#a78bfa", "#ffffff", "bolt"),
-                    features: ["Recommended", "8 Ball Pool iOS", "iOS needs a signing certificate", "Line prediction"],
-                    durations: buildModTiers(1.49)
-                },
-                {
-                    id: "8bp-kos-nonroot",
-                    gameId: "8ball",
-                    gameName: "8 Ball Pool",
-                    title: "K.O.S (Non-root)",
-                    platformLabel: "8 Ball Pool · Android",
-                    needsCert: false,
-                    recommended: true,
-                    inStock: true,
-                    artUrl: createItemArt(28, "K.O.S 8BP", "#450a0a", "#ef4444", "#fbbf24", "crown"),
-                    features: ["Recommended", "King of Shots Non-root", "Android support", "Clear shot guidelines"],
-                    durations: buildModTiers(3.49)
-                },
-                {
-                    id: "8bp-lynx-ios",
-                    gameId: "8ball",
-                    gameName: "8 Ball Pool",
-                    title: "Lynx",
-                    platformLabel: "8 Ball Pool · iOS",
-                    needsCert: true,
-                    recommended: true,
-                    inStock: true,
-                    artUrl: createItemArt(29, "LYNX IOS", "#4c0519", "#fb7185", "#ffffff", "crosshair"),
-                    features: ["Recommended", "8 Ball Pool iOS", "iOS needs a signing certificate", "Full guideline suite"],
-                    durations: buildModTiers(6.49)
-                },
-                {
-                    id: "8bp-amethyst-nonroot",
-                    gameId: "8ball",
-                    gameName: "8 Ball Pool",
-                    title: "Amethyst (Non-root)",
-                    platformLabel: "8 Ball Pool · Android",
-                    needsCert: false,
-                    recommended: false,
-                    inStock: true,
-                    artUrl: createItemArt(30, "AMETHYST", "#2e1065", "#a855f7", "#e9d5ff", "geo"),
-                    features: ["Non-root Android", "Aim & cushion assist", "Lightweight", "Instant WhatsApp order"],
-                    durations: buildModTiers(2.49)
-                },
-                {
-                    id: "8bp-amethyst-ios",
-                    gameId: "8ball",
-                    gameName: "8 Ball Pool",
-                    title: "Amethyst",
-                    platformLabel: "8 Ball Pool · iOS",
-                    needsCert: true,
-                    recommended: false,
-                    inStock: true,
-                    artUrl: createItemArt(31, "AMTH IOS", "#3b0764", "#c084fc", "#fae8ff", "diamond"),
-                    features: ["8 Ball Pool iOS", "iOS needs a signing certificate", "Shot trajectory lines", "Direct IPA support"],
-                    durations: buildModTiers(3.49)
-                },
-                {
-                    id: "8bp-aim-x",
-                    gameId: "8ball",
-                    gameName: "8 Ball Pool",
-                    title: "Aim X (Non-root)",
-                    platformLabel: "8 Ball Pool · Android",
-                    needsCert: false,
-                    recommended: false,
-                    inStock: true,
-                    artUrl: createItemArt(32, "AIM X", "#0c4a6e", "#38bdf8", "#ffffff", "crosshair"),
-                    features: ["Non-root Android", "Aim X guidelines", "Easy setup", "Reliable daily use"],
-                    durations: buildModTiers(2.00)
-                },
-
-                // 4) Certificates: iPhone Certificate with "1 an + 1 luna warranty" at €24.99
-                {
-                    id: "cert-iphone",
-                    gameId: "certificates",
-                    gameName: "Certificates",
-                    title: "iPhone Certificate",
-                    platformLabel: "Certificates · iOS · 1 an + 1 luna warranty",
-                    needsCert: false,
-                    recommended: true,
-                    inStock: true,
-                    isCertificate: true,
-                    artUrl: createItemArt(33, "1AN+1LUNA", "#064e3b", "#34d399", "#a7f3d0", "shield"),
-                    features: [
-                        "1 an + 1 luna warranty la €24.99",
-                        "Semnare directă IPA pe iPhone fără PC",
-                        "Compatibil ESign, Scarlet, Feather & Ksign",
-                        "Comandă și asistență directă pe WhatsApp"
-                    ],
-                    durations: [
-                        {
-                            days: 395,
-                            customLabelRo: "1 an + 1 luna warranty",
-                            customLabelEn: "1 Year + 1 Month Warranty",
-                            subLabelKey: "certWarrantySub",
-                            price: 24.99
-                        },
-                        {
-                            days: 30,
-                            price: 9.99
-                        },
-                        {
-                            days: 7,
-                            price: 6.99
-                        }
-                    ]
-                },
-
-                // 5) OFERTĂ SPECIALĂ (8 Ball Pool: Ninja Permanent iOS 20€ & i3ry Permanent)
-                {
-                    id: "special-ninja-permanent-ios",
-                    gameId: "special",
-                    gameName: "OFERTĂ SPECIALĂ · 8 Ball Pool",
-                    title: "Ninja Permanent (iOS)",
-                    platformLabel: "8 Ball Pool · iOS · OFERTĂ SPECIALĂ",
-                    needsCert: true,
-                    recommended: true,
-                    inStock: true,
-                    isPermanent: true,
-                    artUrl: createItemArt(34, "NINJA PERM", "#78350f", "#fbbf24", "#c084fc", "crown"),
-                    features: [
-                        "Ninja Permanent (iOS) — €20.00",
-                        "8 Ball Pool · Acces Permanent",
-                        "iOS needs a signing certificate",
-                        "Comandă directă pe WhatsApp (+40 754 574 794)"
-                    ],
-                    durations: [
-                        {
-                            days: "Permanent",
-                            customLabelRo: "Permanent",
-                            customLabelEn: "Permanent",
-                            subLabelKey: "permanentSub",
-                            price: 20.00
-                        }
-                    ]
-                },
-                {
-                    id: "special-i3ry-permanent",
-                    gameId: "special",
-                    gameName: "OFERTĂ SPECIALĂ · 8 Ball Pool",
-                    title: "i3ry Permanent",
-                    platformLabel: "8 Ball Pool · Android & iOS · OFERTĂ SPECIALĂ",
-                    needsCert: true,
-                    recommended: true,
-                    inStock: true,
-                    isPermanent: true,
-                    artUrl: createItemArt(35, "I3RY PERM", "#450a0a", "#f87171", "#fbbf24", "ball"),
-                    features: [
-                        "i3ry Permanent — 8 Ball Pool",
-                        "Acces Permanent fără abonament lunar",
-                        "Compatibil 8 Ball Pool",
-                        "Comandă directă pe WhatsApp (+40 754 574 794)"
-                    ],
-                    durations: [
-                        {
-                            days: "Permanent",
-                            customLabelRo: "Permanent",
-                            customLabelEn: "Permanent",
-                            subLabelKey: "permanentSub",
-                            price: 24.99
-                        }
-                    ]
-                }
-            ];
-
-            // 5-star reviews on random mods with short feedback like "legit"
-            var reviewsData = [
-                { id: "rev-1", author: "Alex M.", modName: "Drip Wire (Non-root)", gameName: "Free Fire", rating: 5, text: "legit", timeLabel: "acum 2 ore", verifiedPurchase: true },
-                { id: "rev-2", author: "David R.", modName: "Ninja Permanent (iOS)", gameName: "OFERTĂ SPECIALĂ", rating: 5, text: "super legit", timeLabel: "acum 5 ore", verifiedPurchase: true },
-                { id: "rev-3", author: "Matei C.", modName: "Apis Kernel (Root) + PUBG Flash", gameName: "PUBG Mobile", rating: 5, text: "livrat rapid, legit", timeLabel: "ieri", verifiedPurchase: true },
-                { id: "rev-4", author: "Cristian P.", modName: "Ninja Engine (Non-root & iOS)", gameName: "8 Ball Pool", rating: 5, text: "merge blană", timeLabel: "ieri", verifiedPurchase: true },
-                { id: "rev-5", author: "Ștefan V.", modName: "iPhone Certificate", gameName: "Certificates", rating: 5, text: "100% legit", timeLabel: "acum 2 zile", verifiedPurchase: true },
-                { id: "rev-6", author: "Rareș T.", modName: "i3ry Permanent", gameName: "OFERTĂ SPECIALĂ", rating: 5, text: "legit rău, top", timeLabel: "acum 3 zile", verifiedPurchase: true }
-            ];
-
-            var state = {
-                lang: "ro",
-                view: "games",
-                category: "all",
-                search: "",
-                inStockOnly: false,
-                sortBy: "featured",
-                productId: "cert-iphone",
-                durationIndex: 0,
-                paymentMethod: "Transfer Bancar",
-                lastGeneratedMessage: "",
-                orders: []
-            };
-
-            function t(key) {
-                var dict = translations[state.lang] || translations.ro;
-                return dict[key] !== undefined ? dict[key] : key;
-            }
-
-            function applyTranslations() {
-                document.getElementById("currentLangLabel").textContent = state.lang.toUpperCase();
-                var els = document.querySelectorAll("[data-i18n]");
-                for (var i = 0; i < els.length; i++) {
-                    var k = els[i].getAttribute("data-i18n");
-                    if (translations[state.lang] && translations[state.lang][k]) {
-                        els[i].textContent = translations[state.lang][k];
-                    }
-                }
-            }
-
-            function getProductById(id) {
-                for (var i = 0; i < productsData.length; i++) {
-                    if (productsData[i].id === id) {
-                        return productsData[i];
-                    }
-                }
-                return productsData[0];
-            }
-
-            function renderStars(count) {
-                var n = count || 5;
-                var s = "";
-                for (var i = 0; i < n; i++) {
-                    s += '<span class="text-amber-400 text-sm">★</span>';
-                }
-                return s;
-            }
-
-            // 1) Home view: 5 categories ONLY
-            function renderGamesView() {
-                var html = '<section class="fade-in"><div class="grid grid-cols-2 gap-3.5 sm:gap-5">';
-                for (var i = 0; i < categoriesData.length; i++) {
-                    var cat = categoriesData[i];
-                    var spanCls = (i === categoriesData.length - 1 && categoriesData.length % 2 === 1) ? "col-span-2" : "";
-                    var art = categoryArtMap[cat.id] || categoryArtMap.freefire;
-
-                    html += '<div onclick="navigateTo(\'mods\', \'' + cat.id + '\')" ' +
-                        'class="game-card ' + spanCls + ' relative rounded-2xl overflow-hidden bg-[#13131d] border border-[#222232] hover:border-[#7c74ff]/70 cursor-pointer aspect-[16/10] sm:aspect-[16/11] shadow-lg">' +
-                        '<img src="' + art + '" alt="' + cat.name + '" class="game-card-art w-full h-full object-cover">' +
-                        '<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-transparent pointer-events-none"></div>' +
-                        '<div class="relative z-10 h-full p-3.5 sm:p-5 flex flex-col justify-end" style="margin-top:-100%;">' +
-                        '<h2 class="text-lg sm:text-2xl font-bold text-white tracking-tight leading-tight">' + cat.name + '</h2>' +
-                        '<p class="text-xs sm:text-sm text-gray-300/90 mt-1 font-medium">' + cat.count + ' ' + t(cat.countKey) + ', ' + t("fromPrice") + ' ' + cat.minPrice + '</p>' +
-                        '</div></div>';
-                }
-                html += '</div></section>';
-                return html;
-            }
-
-            // 2) Mods & Certificates catalog view
-            function renderModsView() {
-                var q = (state.search || "").trim().toLowerCase();
-                var activeCat = String(state.category || "all").toLowerCase();
-                var filtered = [];
-
-                for (var i = 0; i < productsData.length; i++) {
-                    var p = productsData[i];
-                    var itemCat = String(p.gameId || "").toLowerCase();
-                    var inStock = p.inStock !== false;
-                    var catMatch = (activeCat === "all") || (itemCat === activeCat);
-                    var stockMatch = (!state.inStockOnly) || inStock;
-                    var searchMatch = !q ||
-                        p.title.toLowerCase().indexOf(q) !== -1 ||
-                        p.platformLabel.toLowerCase().indexOf(q) !== -1 ||
-                        p.gameName.toLowerCase().indexOf(q) !== -1;
-
-                    if (catMatch && stockMatch && searchMatch) {
-                        filtered.push(p);
-                    }
-                }
-
-                if (state.sortBy === "price-asc") {
-                    filtered.sort(function (a, b) {
-                        return a.durations[0].price - b.durations[0].price;
-                    });
-                } else if (state.sortBy === "price-desc") {
-                    filtered.sort(function (a, b) {
-                        return b.durations[0].price - a.durations[0].price;
-                    });
-                }
-
-                var pills = [
-                    { id: "all", label: t("allFilter") + " (" + productsData.length + ")" },
-                    { id: "freefire", label: "Free Fire (15)" },
-                    { id: "pubg", label: "PUBG Mobile (8)" },
-                    { id: "8ball", label: "8 Ball Pool (9)" },
-                    { id: "certificates", label: "Certificates (1)" },
-                    { id: "special", label: t("specialOfferCat") + " (2)" }
-                ];
-
-                var pillsHtml = "";
-                for (var k = 0; k < pills.length; k++) {
-                    var pl = pills[k];
-                    var isAct = activeCat === pl.id;
-                    pillsHtml += '<button type="button" onclick="setCategoryFilter(\'' + pl.id + '\')" ' +
-                        'class="px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition-all ' +
-                        (isAct ? "bg-[#6d65f8] text-white shadow-md shadow-[#6d65f8]/30" : "bg-[#13131d] text-gray-400 hover:text-white border border-[#222232]") + '">' +
-                        pl.label + '</button>';
-                }
-
-                var cardsHtml = "";
-                if (filtered.length === 0) {
-                    cardsHtml = '<div class="bg-[#13131d] border border-[#222232] rounded-2xl p-8 text-center text-sm text-gray-400">' + t("noSearchResults") + '</div>';
-                } else {
-                    for (var idx = 0; idx < filtered.length; idx++) {
-                        var item = filtered[idx];
-                        var startPrice = "€" + item.durations[0].price.toFixed(2);
-                        cardsHtml += '<div onclick="navigateTo(\'product\', \'' + item.id + '\')" ' +
-                            'class="bg-[#13131d] hover:bg-[#181826] border border-[#222232] hover:border-[#7c74ff]/60 rounded-2xl overflow-hidden flex items-stretch cursor-pointer transition-all group shadow-md">' +
-                            '<div class="w-28 sm:w-36 shrink-0 bg-[#171722] overflow-hidden">' +
-                            '<img src="' + item.artUrl + '" alt="' + item.title + '" class="w-full h-full object-cover">' +
-                            '</div>' +
-                            '<div class="flex-1 p-3.5 sm:p-5 flex flex-col justify-center min-w-0">' +
-                            '<h3 class="text-base sm:text-lg font-bold text-white group-hover:text-[#9c95ff] transition-colors leading-snug">' + item.title + '</h3>' +
-                            (item.recommended ? '<div class="text-xs sm:text-sm font-semibold text-[#7c74ff] mt-1">' + t("recommended") + '</div>' : '') +
-                            '<div class="text-xs sm:text-sm text-gray-400 mt-1">' + item.platformLabel + '</div>' +
-                            (item.needsCert ? '<div class="text-[11px] sm:text-xs text-gray-400/90 mt-1">' + t("iosCertNote") + '</div>' : '') +
-                            '<div class="text-base sm:text-lg font-extrabold text-white mt-2.5 tracking-tight">' + t("fromPrice") + ' ' + startPrice + '</div>' +
-                            '</div></div>';
-                    }
-                }
-
-                return '<section class="fade-in max-w-3xl mx-auto">' +
-                    '<div class="flex flex-wrap items-center justify-between gap-3 mb-4">' +
-                    '<button type="button" onclick="navigateTo(\'games\')" class="inline-flex items-center gap-2 text-sm font-medium text-gray-300 hover:text-white bg-[#13131d] border border-[#222232] px-3.5 py-2 rounded-xl transition-colors">' +
-                    '<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>' +
-                    '<span>' + t("backBtn") + '</span></button>' +
-                    '<div class="flex items-center gap-2 overflow-x-auto pb-1">' + pillsHtml + '</div>' +
-                    '</div>' +
-                    '<div class="relative mb-3.5">' +
-                    '<svg class="w-4 h-4 text-gray-500 absolute left-4 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>' +
-                    '<input id="searchModsInput" type="text" value="' + (state.search || "").replace(/"/g, "&quot;") + '" oninput="handleSearchInput(this.value)" placeholder="' + t("searchPlaceholder") + '" ' +
-                    'class="w-full bg-[#13131d] border border-[#222232] focus:border-[#7c74ff] rounded-2xl pl-11 pr-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none transition-colors">' +
-                    '</div>' +
-                    '<div class="flex items-center justify-between gap-3 mb-5">' +
-                    '<button type="button" onclick="toggleInStockFilter()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-colors ' +
-                    (state.inStockOnly ? "bg-[#122b22] border-[#34d399]/50 text-[#34d399]" : "bg-[#13131d] border-[#222232] text-gray-300 hover:text-white") + '">' +
-                    '<span class="w-2 h-2 rounded-full bg-[#34d399]"></span>' +
-                    '<span>' + t("onlyInStock") + '</span></button>' +
-                    '<select onchange="handleSortChange(this.value)" class="bg-[#13131d] border border-[#222232] focus:border-[#7c74ff] rounded-xl px-3 py-2 text-xs sm:text-sm text-gray-200 focus:outline-none">' +
-                    '<option value="featured"' + (state.sortBy === "featured" ? " selected" : "") + '>' + t("sortFeatured") + '</option>' +
-                    '<option value="price-asc"' + (state.sortBy === "price-asc" ? " selected" : "") + '>' + t("sortPriceAsc") + '</option>' +
-                    '<option value="price-desc"' + (state.sortBy === "price-desc" ? " selected" : "") + '>' + t("sortPriceDesc") + '</option>' +
-                    '</select>' +
-                    '</div>' +
-                    '<div class="grid grid-cols-1 gap-3.5">' + cardsHtml + '</div>' +
-                    '</section>';
-            }
-
-            // 3) Product detail & duration selector view
-            function renderProductView() {
-                var product = getProductById(state.productId);
-                var dIdx = state.durationIndex;
-                if (dIdx < 0 || dIdx >= product.durations.length) {
-                    dIdx = 0;
-                }
-
-                var selectedTier = product.durations[dIdx];
-                var oneDayPrice = product.durations[0].price;
-                var isPerm = selectedTier.days === "Permanent";
-                var perDay = (!isPerm && selectedTier.days > 0) ? (selectedTier.price / selectedTier.days) : 0;
-                var savingsPct = (!isPerm && !product.isCertificate && selectedTier.days > 1)
-                    ? Math.round((1 - (perDay / oneDayPrice)) * 100)
-                    : 0;
-
-                var summaryNote = isPerm
-                    ? t("permanentNote")
-                    : (product.isCertificate
-                        ? t("certWarrantyNote")
-                        : (savingsPct > 0 ? savingsPct + "% " + t("lessPerDay") : t("basePlanInfo")));
-
-                var tiersHtml = "";
-                for (var i = 0; i < product.durations.length; i++) {
-                    var tier = product.durations[i];
-                    var isSel = i === dIdx;
-                    var isFullWidth = (product.durations.length === 1) || (i === product.durations.length - 1 && product.durations.length % 2 === 1);
-
-                    var labelText = tier.customLabelRo
-                        ? (state.lang === "ro" ? tier.customLabelRo : tier.customLabelEn)
-                        : (tier.days === 1 ? "1 " + t("daySingular") : tier.days + " " + t("daysPlural"));
-
-                    var subText = tier.subLabelKey
-                        ? t(tier.subLabelKey)
-                        : (tier.days > 1 ? "€" + (tier.price / tier.days).toFixed(2) + " " + t("perDay") : "");
-
-                    tiersHtml += '<div onclick="selectDurationTier(' + i + ')" ' +
-                        'class="duration-card ' + (isFullWidth ? "col-span-2" : "") + ' ' +
-                        (isSel ? "selected" : "bg-[#101018] border-[#222232] hover:border-[#35354c]") +
-                        ' border rounded-2xl p-4 sm:p-5 cursor-pointer flex flex-col justify-between min-h-[104px] sm:min-h-[116px]">' +
-                        '<div>' +
-                        '<div class="text-xs sm:text-sm font-semibold ' + (isSel ? "text-gray-200" : "text-gray-400") + '">' + labelText + '</div>' +
-                        '<div class="text-xl sm:text-2xl font-extrabold text-white mt-1 tracking-tight">€' + tier.price.toFixed(2) + '</div>' +
-                        '</div>' +
-                        (subText ? '<div class="text-xs text-gray-400/90 mt-2 font-medium">' + subText + '</div>' : '<div class="mt-2 h-4"></div>') +
-                        '</div>';
-                }
-
-                var featuresHtml = "";
-                for (var f = 0; f < product.features.length; f++) {
-                    featuresHtml += '<li class="flex items-center gap-2 text-xs sm:text-sm text-gray-300">' +
-                        '<span class="text-[#7c74ff] font-bold">✓</span>' +
-                        '<span>' + product.features[f] + '</span></li>';
-                }
-
-                return '<section class="max-w-xl mx-auto fade-in">' +
-                    '<div class="mb-5 flex items-center justify-between">' +
-                    '<button type="button" onclick="navigateTo(\'mods\', \'' + product.gameId + '\')" class="inline-flex items-center gap-1.5 text-xs sm:text-sm text-gray-400 hover:text-white transition-colors">' +
-                    '<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>' +
-                    '<span>' + product.gameName + '</span></button>' +
-                    (product.recommended ? '<span class="text-xs font-semibold text-[#7c74ff] bg-[#6d65f8]/15 px-2.5 py-1 rounded-full">' + t("recommended") + '</span>' : '') +
-                    '</div>' +
-                    '<div class="flex items-center gap-4 mb-3">' +
-                    '<img src="' + product.artUrl + '" alt="' + product.title + '" class="w-16 h-16 rounded-2xl object-cover border border-[#222232] shrink-0">' +
-                    '<div>' +
-                    '<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#122b22] text-[#34d399] text-xs font-semibold">' +
-                    '<span class="w-2 h-2 rounded-full bg-[#34d399]"></span>' +
-                    '<span>' + t("inStock") + '</span></div>' +
-                    '<h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight mt-1.5">' + product.title + '</h1>' +
-                    '</div></div>' +
-                    '<div class="text-sm text-gray-400 mt-2">' + product.platformLabel + '</div>' +
-                    (product.needsCert ? '<div class="mt-2 inline-flex items-center gap-1.5 text-xs text-amber-300/90 bg-amber-500/10 border border-amber-500/20 px-3 py-1.5 rounded-xl"><span>ℹ️</span><span>' + t("iosCertNote") + '</span></div>' : '') +
-                    '<div class="flex items-center justify-between mt-7 mb-3.5">' +
-                    '<h2 class="text-sm sm:text-base font-bold text-white">' + t("chooseHowLong") + '</h2>' +
-                    '<span class="text-xs sm:text-sm text-gray-400 font-medium">' + product.durations.length + ' ' + t("optionsCount") + '</span></div>' +
-                    '<div class="grid grid-cols-2 gap-3 sm:gap-3.5">' + tiersHtml + '</div>' +
-                    '<div class="mt-6 bg-[#101018] border border-[#222232] rounded-3xl p-4 sm:p-5 flex items-center justify-between gap-4 shadow-2xl">' +
-                    '<div><div class="text-xs sm:text-sm text-gray-400 font-medium">' + summaryNote + '</div>' +
-                    '<div class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight mt-0.5">€' + selectedTier.price.toFixed(2) + '</div></div>' +
-                    '<button type="button" onclick="openCheckoutModal()" class="btn-accent text-white text-sm sm:text-base font-bold px-7 sm:px-9 py-3.5 sm:py-4 rounded-full whitespace-nowrap">' + t("buyNow") + '</button>' +
-                    '</div>' +
-                    '<div class="mt-5 bg-[#101018]/80 border border-[#1e1e2c] rounded-2xl p-4 sm:p-5">' +
-                    '<h3 class="text-xs font-bold uppercase tracking-wider text-gray-400 mb-3">' + t("featuresTitle") + '</h3>' +
-                    '<ul class="grid grid-cols-1 sm:grid-cols-2 gap-2">' + featuresHtml + '</ul>' +
-                    '</div></section>';
-            }
-
-            // 4) Reviews view (5-star reviews + after-purchase requirement)
-            function renderReviewsView() {
-                var orderOptionsHtml = "";
-                for (var i = 0; i < state.orders.length; i++) {
-                    var o = state.orders[i];
-                    orderOptionsHtml += '<option value="' + o.orderId + '">' + o.orderId + ' — ' + o.productTitle + ' (€' + o.price + ')</option>';
-                }
-
-                var formBlockHtml = "";
-                if (state.orders.length === 0) {
-                    formBlockHtml = '<div class="p-4 rounded-2xl bg-[#0b0b12] border border-amber-500/25 text-xs sm:text-sm text-amber-200/90">' +
-                        t("noEligibleOrders") +
-                        '<div class="mt-3"><button type="button" onclick="navigateTo(\'mods\', \'all\')" class="btn-accent text-white text-xs font-bold px-4 py-2 rounded-full">' + t("browseMods") + '</button></div>' +
-                        '</div>';
-                } else {
-                    formBlockHtml = '<form onsubmit="submitPostPurchaseReview(event)" class="space-y-3.5">' +
-                        '<div><label class="block text-xs font-medium text-gray-400 mb-1.5">' + t("selectPurchasedOrder") + '</label>' +
-                        '<select id="reviewOrderSelect" class="w-full bg-[#0b0b12] border border-[#26263a] rounded-xl px-3.5 py-2.5 text-xs sm:text-sm text-white focus:outline-none focus:border-[#7c74ff]">' + orderOptionsHtml + '</select></div>' +
-                        '<div><label class="block text-xs font-medium text-gray-400 mb-1.5">' + t("reviewCommentLabel") + '</label>' +
-                        '<input id="reviewCommentInput" type="text" required maxlength="120" placeholder="legit" class="w-full bg-[#0b0b12] border border-[#26263a] rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-gray-600 focus:outline-none focus:border-[#7c74ff]"></div>' +
-                        '<button type="submit" class="btn-accent text-white text-xs sm:text-sm font-bold px-6 py-3 rounded-full">' + t("submitReviewBtn") + '</button>' +
-                        '</form>';
-                }
-
-                var listHtml = "";
-                for (var r = 0; r < reviewsData.length; r++) {
-                    var rev = reviewsData[r];
-                    listHtml += '<div class="bg-[#13131d] border border-[#222232] rounded-2xl p-4 sm:p-5">' +
-                        '<div class="flex items-center justify-between gap-2">' +
-                        '<div class="flex items-center gap-2">' + renderStars(rev.rating) +
-                        '<span class="text-xs font-bold text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-full">5.0</span></div>' +
-                        '<span class="text-xs text-gray-500">' + rev.timeLabel + '</span></div>' +
-                        '<p class="text-base sm:text-lg font-bold text-white mt-2">“' + rev.text + '”</p>' +
-                        '<div class="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-xs text-gray-400">' +
-                        '<span><strong class="text-gray-200">' + rev.modName + '</strong> · ' + rev.gameName + '</span>' +
-                        '<span class="text-[#9c95ff]">' + rev.author + ' • Verified purchase</span></div>' +
-                        '</div>';
-                }
-
-                return '<section class="max-w-3xl mx-auto fade-in space-y-5">' +
-                    '<div class="flex items-center justify-between">' +
-                    '<button type="button" onclick="navigateTo(\'games\')" class="inline-flex items-center gap-2 text-sm font-medium text-gray-300 hover:text-white bg-[#13131d] border border-[#222232] px-3.5 py-2 rounded-xl transition-colors">' +
-                    '<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>' +
-                    '<span>' + t("backBtn") + '</span></button>' +
-                    '<span class="text-xs font-semibold text-amber-300 bg-amber-500/10 border border-amber-500/25 px-3 py-1 rounded-full">★★★★★ 5/5</span>' +
-                    '</div>' +
-                    '<div class="bg-[#13131d] border border-[#222232] rounded-2xl p-5">' +
-                    '<h1 class="text-xl sm:text-2xl font-extrabold text-white">' + t("reviewsHeading") + '</h1>' +
-                    '<p class="text-xs sm:text-sm text-gray-400 mt-1">' + t("reviewsSubheading") + '</p>' +
-                    '<div class="mt-3 p-3 rounded-xl bg-[#6d65f8]/10 border border-[#6d65f8]/30 text-xs text-[#c7c3ff]">' +
-                    '✓ ' + t("afterPurchaseNotice") +
-                    '</div></div>' +
-                    '<div class="bg-[#13131d] border border-[#222232] rounded-2xl p-5">' +
-                    '<h2 class="text-sm sm:text-base font-bold text-white mb-3">' + t("writeReviewTitle") + '</h2>' +
-                    formBlockHtml +
-                    '</div>' +
-                    '<div class="space-y-3">' + listHtml + '</div>' +
-                    '</section>';
-            }
-
-            function renderCurrentView() {
-                var main = document.getElementById("appMain");
-                if (!main) {
-                    return;
-                }
-                if (state.view === "mods") {
-                    main.innerHTML = renderModsView();
-                } else if (state.view === "product") {
-                    main.innerHTML = renderProductView();
-                } else if (state.view === "reviews") {
-                    main.innerHTML = renderReviewsView();
-                } else {
-                    main.innerHTML = renderGamesView();
-                }
-            }
-
-            // Public handlers
-            window.navigateTo = function (viewName, param) {
-                if (viewName === "home" || viewName === "games") {
-                    state.view = "games";
-                } else if (viewName === "mods") {
-                    state.view = "mods";
-                    if (param) {
-                        state.category = String(param).toLowerCase();
-                    }
-                } else if (viewName === "product") {
-                    state.view = "product";
-                    if (param) {
-                        state.productId = param;
-                        state.durationIndex = 0;
-                    }
-                } else if (viewName === "reviews") {
-                    state.view = "reviews";
-                }
-                window.scrollTo(0, 0);
-                renderCurrentView();
-            };
-
-            window.setCategoryFilter = function (catId) {
-                state.category = String(catId || "all").toLowerCase();
-                renderCurrentView();
-            };
-
-            window.handleSearchInput = function (val) {
-                state.search = val;
-                renderCurrentView();
-                var inp = document.getElementById("searchModsInput");
-                if (inp) {
-                    inp.focus();
-                    try {
-                        inp.setSelectionRange(val.length, val.length);
-                    } catch (e) {}
-                }
-            };
-
-            window.toggleInStockFilter = function () {
-                state.inStockOnly = !state.inStockOnly;
-                renderCurrentView();
-            };
-
-            window.handleSortChange = function (val) {
-                state.sortBy = val;
-                renderCurrentView();
-            };
-
-            window.selectDurationTier = function (idx) {
-                state.durationIndex = idx;
-                renderCurrentView();
-            };
-
-            window.toggleLangDropdown = function (ev) {
-                if (ev && ev.stopPropagation) {
-                    ev.stopPropagation();
-                }
-                var menu = document.getElementById("langDropdownMenu");
-                if (menu) {
-                    menu.classList.toggle("hidden");
-                }
-            };
-
-            window.setLanguage = function (lang) {
-                state.lang = lang === "en" ? "en" : "ro";
-                var menu = document.getElementById("langDropdownMenu");
-                if (menu) {
-                    menu.classList.add("hidden");
-                }
-                applyTranslations();
-                renderCurrentView();
-            };
-
-            window.toggleDrawer = function (open) {
-                var ov = document.getElementById("drawerOverlay");
-                var dr = document.getElementById("sideDrawer");
-                if (!ov || !dr) {
-                    return;
-                }
-                if (open) {
-                    ov.classList.remove("hidden");
-                    dr.classList.remove("translate-x-full");
-                } else {
-                    dr.classList.add("translate-x-full");
-                    ov.classList.add("hidden");
-                }
-            };
-
-            window.openCheckoutModal = function () {
-                var product = getProductById(state.productId);
-                var tier = product.durations[state.durationIndex] || product.durations[0];
-                var durLabel = tier.customLabelRo
-                    ? (state.lang === "ro" ? tier.customLabelRo : tier.customLabelEn)
-                    : (tier.days === 1 ? "1 " + t("daySingular") : tier.days + " " + t("daysPlural"));
-
-                document.getElementById("modalProductTitle").textContent = product.title;
-                document.getElementById("modalProductMeta").textContent = product.gameName + " • " + durLabel;
-                document.getElementById("modalPrice").textContent = "€" + tier.price.toFixed(2);
-
-                document.getElementById("checkoutStepForm").classList.remove("hidden");
-                document.getElementById("checkoutStepSuccess").classList.add("hidden");
-
-                var modal = document.getElementById("checkoutModal");
-                modal.classList.remove("hidden");
-                modal.classList.add("flex");
-            };
-
-            window.closeCheckoutModal = function () {
-                var modal = document.getElementById("checkoutModal");
-                if (modal) {
-                    modal.classList.add("hidden");
-                    modal.classList.remove("flex");
-                }
-            };
-
-            window.selectPayment = function (method, btn) {
-                state.paymentMethod = method;
-                var btns = document.querySelectorAll(".pay-method-btn");
-                for (var i = 0; i < btns.length; i++) {
-                    btns[i].classList.remove("border-[#7c74ff]", "bg-[#17162b]", "text-white");
-                    btns[i].classList.add("border-[#26263a]", "bg-[#0a0a10]", "text-gray-300");
-                }
-                if (btn) {
-                    btn.classList.remove("border-[#26263a]", "bg-[#0a0a10]", "text-gray-300");
-                    btn.classList.add("border-[#7c74ff]", "bg-[#17162b]", "text-white");
-                }
-            };
-
-            function getFormattedDateTime() {
-                var d = new Date();
-                var pad = function (n) { return n < 10 ? "0" + n : String(n); };
-                return {
-                    date: pad(d.getDate()) + "." + pad(d.getMonth() + 1) + "." + d.getFullYear(),
-                    time: pad(d.getHours()) + ":" + pad(d.getMinutes()) + ":" + pad(d.getSeconds())
-                };
-            }
-
-            window.processWhatsAppOrder = function (ev) {
-                if (ev && ev.preventDefault) {
-                    ev.preventDefault();
-                }
-
-                var product = getProductById(state.productId);
-                var tier = product.durations[state.durationIndex] || product.durations[0];
-                var customerNote = (document.getElementById("checkoutCustomerInfo").value || "").trim();
-                var randomPart = Math.floor(100000 + Math.random() * 900000);
-                var orderId = "KXN-" + randomPart;
-                var dt = getFormattedDateTime();
-
-                var durText = tier.customLabelRo
-                    ? (state.lang === "ro" ? tier.customLabelRo : tier.customLabelEn)
-                    : (tier.days === 1 ? "1 Zi (1 Day)" : tier.days + " Zile (" + tier.days + " Days)");
-
-                var lines = [
-                    "🛒 *COMANDĂ NOUĂ — KUANXSTORE*",
-                    "🆔 *Order ID:* " + orderId,
-                    "📂 *Categorie:* " + product.gameName,
-                    "📦 *Produs / Mod:* " + product.title,
-                    "⏳ *Durată / Zile:* " + durText,
-                    "💶 *Preț:* €" + tier.price.toFixed(2),
-                    "💳 *Metoda de plată:* " + state.paymentMethod,
-                    "📅 *Data:* " + dt.date,
-                    "🕒 *Ora:* " + dt.time
-                ];
-                if (customerNote) {
-                    lines.push("👤 *Client / Info:* " + customerNote);
-                }
-
-                var fullMsg = lines.join("\n");
-                state.lastGeneratedMessage = fullMsg;
-
-                state.orders.unshift({
-                    orderId: orderId,
-                    gameName: product.gameName,
-                    productTitle: product.title,
-                    durationText: durText,
-                    price: tier.price.toFixed(2),
-                    paymentMethod: state.paymentMethod,
-                    date: dt.date,
-                    time: dt.time
-                });
-
-                var waUrl = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(fullMsg);
-
-                document.getElementById("generatedOrderId").textContent = orderId;
-                document.getElementById("orderMessagePreview").textContent = fullMsg;
-                document.getElementById("whatsappOrderHref").href = waUrl;
-
-                document.getElementById("checkoutStepForm").classList.add("hidden");
-                document.getElementById("checkoutStepSuccess").classList.remove("hidden");
-
-                try {
-                    window.open(waUrl, "_blank", "noopener,noreferrer");
-                } catch (e) {}
-            };
-
-            window.copyGeneratedMessage = function () {
-                var textToCopy = state.lastGeneratedMessage || "";
-                if (!textToCopy) {
-                    return;
-                }
-                var tempArea = document.createElement("textarea");
-                tempArea.value = textToCopy;
-                document.body.appendChild(tempArea);
-                tempArea.select();
-                try {
-                    document.execCommand("copy");
-                    showToast("Mesajul comenzii a fost copiat!");
-                } catch (e) {
-                    showToast("Selectează și copiază mesajul din casetă.");
-                }
-                document.body.removeChild(tempArea);
-            };
-
-            window.submitPostPurchaseReview = function (ev) {
-                if (ev && ev.preventDefault) {
-                    ev.preventDefault();
-                }
-                if (state.orders.length === 0) {
-                    showToast(t("noEligibleOrders"));
-                    return;
-                }
-
-                var selEl = document.getElementById("reviewOrderSelect");
-                var commentEl = document.getElementById("reviewCommentInput");
-                var selectedOrderId = selEl ? selEl.value : state.orders[0].orderId;
-                var commentText = commentEl ? commentEl.value.trim() : "";
-
-                if (!commentText) {
-                    return;
-                }
-
-                var matchedOrder = state.orders[0];
-                for (var i = 0; i < state.orders.length; i++) {
-                    if (state.orders[i].orderId === selectedOrderId) {
-                        matchedOrder = state.orders[i];
-                        break;
-                    }
-                }
-
-                reviewsData.unshift({
-                    id: "rev-" + Date.now(),
-                    author: "Client (" + matchedOrder.orderId + ")",
-                    modName: matchedOrder.productTitle,
-                    gameName: matchedOrder.gameName,
-                    rating: 5,
-                    text: commentText,
-                    timeLabel: "chiar acum",
-                    verifiedPurchase: true
-                });
-
-                showToast("Recenzia de 5 stele după cumpărare a fost adăugată!");
-                renderCurrentView();
-            };
-
-            window.openOrderLookup = function () {
-                var box = document.getElementById("savedOrdersList");
-                if (!box) {
-                    return;
-                }
-                if (state.orders.length === 0) {
-                    box.innerHTML = '<div class="p-4 rounded-2xl bg-[#0a0a10] border border-[#222232] text-xs text-gray-400 text-center">' + t("noOrdersYet") + '</div>';
-                } else {
-                    var html = "";
-                    for (var i = 0; i < state.orders.length; i++) {
-                        var o = state.orders[i];
-                        html += '<div class="p-3.5 rounded-2xl bg-[#0a0a10] border border-[#242436]">' +
-                            '<div class="flex items-center justify-between text-xs text-gray-400"><span>' + o.gameName + ' • ' + o.durationText + '</span><span class="text-white font-bold">€' + o.price + '</span></div>' +
-                            '<div class="text-sm font-bold text-white mt-0.5">' + o.productTitle + '</div>' +
-                            '<div class="text-[11px] text-gray-400 mt-1">' + o.paymentMethod + ' • ' + o.date + ' ' + o.time + '</div>' +
-                            '<div class="mt-2 px-2.5 py-1.5 rounded-lg bg-[#141420] font-mono text-xs text-[#9a93ff]">' + o.orderId + '</div></div>';
-                    }
-                    box.innerHTML = html;
-                }
-                var modal = document.getElementById("lookupModal");
-                modal.classList.remove("hidden");
-                modal.classList.add("flex");
-            };
-
-            window.closeLookupModal = function () {
-                var modal = document.getElementById("lookupModal");
-                if (modal) {
-                    modal.classList.add("hidden");
-                    modal.classList.remove("flex");
-                }
-            };
-
-            window.showToast = function (msg) {
-                var toast = document.getElementById("toastNotification");
-                var txt = document.getElementById("toastMessage");
-                if (!toast || !txt) {
-                    return;
-                }
-                txt.textContent = msg;
-                toast.classList.remove("hidden");
-                toast.classList.add("flex");
-                setTimeout(function () {
-                    toast.classList.add("hidden");
-                    toast.classList.remove("flex");
-                }, 2800);
-            };
-
-            document.addEventListener("click", function () {
-                var menu = document.getElementById("langDropdownMenu");
-                if (menu && !menu.classList.contains("hidden")) {
-                    menu.classList.add("hidden");
-                }
-            });
-
-            function initApp() {
-                applyTranslations();
-                renderCurrentView();
-            }
-
-            if (document.readyState === "loading") {
-                document.addEventListener("DOMContentLoaded", initApp);
-            } else {
-                initApp();
-            }
-            window.addEventListener("load", initApp);
-        })();
-    </script>
+  </div>
+
+  <script>
+    // Destination WhatsApp number in international format without "+" or spaces
+    const WHATSAPP_NUMBER = "40754574794";
+
+    function getModArtwork(code, gradStart, gradEnd, accentHex) {
+      return `
+        <svg viewBox="0 0 120 120" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g-${code}" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="${gradStart}"/>
+              <stop offset="100%" stop-color="${gradEnd}"/>
+            </linearGradient>
+            <radialGradient id="glow-${code}" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="${accentHex}" stop-opacity="0.45"/>
+              <stop offset="100%" stop-color="${gradEnd}" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="120" height="120" fill="url(#g-${code})"/>
+          <circle cx="60" cy="60" r="52" fill="url(#glow-${code})"/>
+          <polygon points="60,12 104,36 104,84 60,108 16,84 16,36" fill="none" stroke="${accentHex}" stroke-opacity="0.35" stroke-width="2"/>
+          <text x="60" y="67" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="900" font-size="28" letter-spacing="1">${code}</text>
+          <text x="60" y="92" text-anchor="middle" fill="${accentHex}" font-family="Inter, sans-serif" font-weight="800" font-size="9" letter-spacing="2">KUANX</text>
+        </svg>
+      `;
+    }
+
+    // All 21 mods across Free Fire and 8 Ball Pool with exact pricing options
+    const MODS_CATALOG = [
+      // Free Fire (12 mods)
+      {
+        id: "drip-client",
+        name: "Drip Client (Non-root)",
+        game: "Free Fire",
+        platforms: ["Android"],
+        platformsText: "Free Fire • Android",
+        needsCert: false,
+        recommended: true,
+        inStock: true,
+        art: { code: "DRIP", c1: "#2e1065", c2: "#090d16", accent: "#c084fc" },
+        description: "Drip Client (Non-root) for Free Fire on Android. Safe, smooth ESP & Aim features with instant license key activation.",
+        options: [
+          { label: "1 Day", price: 5.49, days: 1 },
+          { label: "3 Days", price: 6.49, days: 3 },
+          { label: "7 Days", price: 7.49, days: 7 },
+          { label: "15 Days", price: 9.99, days: 15 },
+          { label: "30 Days", price: 14.99, days: 30 }
+        ]
+      },
+      {
+        id: "drip-wire",
+        name: "Drip Wire (Non-root)",
+        game: "Free Fire",
+        platforms: ["Android", "iOS"],
+        platformsText: "Free Fire • Android, iOS",
+        needsCert: true,
+        recommended: false,
+        inStock: true,
+        art: { code: "WIRE", c1: "#3b0764", c2: "#111827", accent: "#a855f7" },
+        description: "Drip Wire (Non-root) supports both Android and iOS devices. Select your preferred duration and platform.",
+        options: [
+          { label: "1 Day (Android)", price: 4.99, days: 1 },
+          { label: "1 Day (iOS)", price: 4.99, days: 1 },
+          { label: "7 Days (Android)", price: 11.99, days: 7 },
+          { label: "7 Days (iOS)", price: 11.99, days: 7 },
+          { label: "30 Days (Android)", price: 22.99, days: 30 },
+          { label: "30 Days (iOS)", price: 22.99, days: 30 }
+        ]
+      },
+      {
+        id: "ultima",
+        name: "Ultima",
+        game: "Free Fire",
+        platforms: ["iOS"],
+        platformsText: "Free Fire • iOS",
+        needsCert: true,
+        recommended: false,
+        inStock: true,
+        art: { code: "ULT", c1: "#4c1d95", c2: "#0f172a", accent: "#818cf8" },
+        description: "Ultima for Free Fire on iOS. High-precision iOS IPA mod requiring an active signing certificate.",
+        options: [
+          { label: "1 Day", price: 6.99, days: 1 },
+          { label: "7 Days", price: 13.99, days: 7 },
+          { label: "30 Days", price: 24.99, days: 30 }
+        ]
+      },
+      {
+        id: "aim-hack",
+        name: "Aim Hack (Non-root)",
+        game: "Free Fire",
+        platforms: ["Android", "iOS"],
+        platformsText: "Free Fire • Android, iOS",
+        needsCert: true,
+        recommended: false,
+        inStock: true,
+        art: { code: "AIM", c1: "#7f1d1d", c2: "#090a0f", accent: "#f87171" },
+        description: "Aim Hack (Non-root) for Free Fire on Android and iOS. Flexible hourly, daily, weekly and monthly keys.",
+        options: [
+          { label: "1 Hour", price: 2.99, days: null },
+          { label: "6 Hours", price: 3.99, days: null },
+          { label: "1 Day", price: 4.99, days: 1 },
+          { label: "7 Days", price: 9.99, days: 7 },
+          { label: "30 Days", price: 17.99, days: 30 }
+        ]
+      },
+      {
+        id: "angry-mod",
+        name: "Angry Mod (Root)",
+        game: "Free Fire",
+        platforms: ["Android"],
+        platformsText: "Free Fire • Android",
+        needsCert: false,
+        recommended: false,
+        inStock: true,
+        art: { code: "ANGRY", c1: "#7c2d12", c2: "#0c0a09", accent: "#fb923c" },
+        description: "Angry Mod (Root) built specifically for rooted Android devices running Free Fire.",
+        options: [
+          { label: "1 Day", price: 3.99, days: 1 },
+          { label: "7 Days", price: 8.99, days: 7 },
+          { label: "30 Days", price: 15.99, days: 30 }
+        ]
+      },
+      {
+        id: "br-mods",
+        name: "BR Mods (Root / Non-root)",
+        game: "Free Fire",
+        platforms: ["Android"],
+        platformsText: "Free Fire • Android",
+        needsCert: false,
+        recommended: false,
+        inStock: true,
+        art: { code: "BR", c1: "#1e3a8a", c2: "#090d16", accent: "#38bdf8" },
+        description: "BR Mods works on both Root and Non-root Android devices for Free Fire.",
+        options: [
+          { label: "1 Day", price: 3.49, days: 1 },
+          { label: "7 Days", price: 7.99, days: 7 },
+          { label: "30 Days", price: 14.99, days: 30 }
+        ]
+      },
+      {
+        id: "phantom",
+        name: "Phantom (Non-root)",
+        game: "Free Fire",
+        platforms: ["Android", "iOS"],
+        platformsText: "Free Fire • Android, iOS",
+        needsCert: true,
+        recommended: true,
+        inStock: true,
+        art: { code: "PHM", c1: "#78350f", c2: "#090a0f", accent: "#fbbf24" },
+        description: "Phantom (Non-root) for Free Fire on Android and iOS. Recommended for stability and instant key delivery.",
+        options: [
+          { label: "1 Hour", price: 2.69, days: null },
+          { label: "6 Hours", price: 3.49, days: null },
+          { label: "1 Day", price: 4.49, days: 1 },
+          { label: "7 Days", price: 8.99, days: 7 },
+          { label: "30 Days", price: 15.99, days: 30 }
+        ]
+      },
+      {
+        id: "velora",
+        name: "Velora",
+        game: "Free Fire",
+        platforms: ["iOS"],
+        platformsText: "Free Fire • iOS",
+        needsCert: true,
+        recommended: false,
+        inStock: true,
+        art: { code: "VLR", c1: "#581c87", c2: "#090a0f", accent: "#e879f9" },
+        description: "Velora for Free Fire on iOS. Includes 1, 3, 7, 15 and 30 days license durations.",
+        options: [
+          { label: "1 Day", price: 5.49, days: 1 },
+          { label: "3 Days", price: 8.49, days: 3 },
+          { label: "7 Days", price: 11.99, days: 7 },
+          { label: "15 Days", price: 14.99, days: 15 },
+          { label: "30 Days", price: 16.99, days: 30 }
+        ]
+      },
+      {
+        id: "vyrtx",
+        name: "Vyrtx (Non-root)",
+        game: "Free Fire",
+        platforms: ["Android", "iOS"],
+        platformsText: "Free Fire • Android, iOS",
+        needsCert: true,
+        recommended: false,
+        inStock: true,
+        art: { code: "VYRTX", c1: "#991b1b", c2: "#0b0c10", accent: "#ef4444" },
+        description: "Vyrtx (Non-root) for Free Fire on Android and iOS with duration options from 1 Hour up to 30 Days.",
+        options: [
+          { label: "1 Hour", price: 2.99, days: null },
+          { label: "3 Hours", price: 2.99, days: null },
+          { label: "6 Hours", price: 3.99, days: null },
+          { label: "12 Hours", price: 3.99, days: null },
+          { label: "1 Day", price: 4.49, days: 1 },
+          { label: "3 Days", price: 6.49, days: 3 },
+          { label: "7 Days", price: 9.99, days: 7 },
+          { label: "30 Days", price: 14.99, days: 30 }
+        ]
+      },
+      {
+        id: "xreg",
+        name: "XREG (Non-root)",
+        game: "Free Fire",
+        platforms: ["Android", "iOS"],
+        platformsText: "Free Fire • Android, iOS",
+        needsCert: true,
+        recommended: false,
+        inStock: true,
+        art: { code: "XREG", c1: "#1d4ed8", c2: "#090d16", accent: "#60a5fa" },
+        description: "XREG (Non-root) for Free Fire. Separate iOS and Android keys across hourly, daily, weekly and monthly durations.",
+        options: [
+          { label: "1 Hour • iOS", price: 2.59, days: null },
+          { label: "1 Hour • Android", price: 2.59, days: null },
+          { label: "3 Hours • iOS", price: 2.75, days: null },
+          { label: "3 Hours • Android", price: 2.75, days: null },
+          { label: "6 Hours • iOS", price: 3.50, days: null },
+          { label: "6 Hours • Android", price: 3.50, days: null },
+          { label: "12 Hours • iOS", price: 3.75, days: null },
+          { label: "12 Hours • Android", price: 3.75, days: null },
+          { label: "1 Day • iOS", price: 5.49, days: 1 },
+          { label: "1 Day • Android", price: 5.49, days: 1 },
+          { label: "3 Days • iOS", price: 7.49, days: 3 },
+          { label: "3 Days • Android", price: 7.49, days: 3 },
+          { label: "7 Days • iOS", price: 11.99, days: 7 },
+          { label: "7 Days • Android", price: 11.99, days: 7 },
+          { label: "30 Days • iOS", price: 17.49, days: 30 },
+          { label: "30 Days • Android", price: 17.49, days: 30 }
+        ]
+      },
+      {
+        id: "fluorite-magic",
+        name: "Fluorite Magic",
+        game: "Free Fire",
+        platforms: ["iOS"],
+        platformsText: "Free Fire • iOS",
+        needsCert: true,
+        recommended: false,
+        inStock: true,
+        art: { code: "FLR", c1: "#0369a1", c2: "#090d16", accent: "#38bdf8" },
+        description: "Fluorite Magic for Free Fire on iOS devices. Clean UI and reliable performance.",
+        options: [
+          { label: "1 Day", price: 6.99, days: 1 },
+          { label: "7 Days", price: 13.99, days: 7 },
+          { label: "30 Days", price: 24.99, days: 30 }
+        ]
+      },
+      {
+        id: "nex-wire",
+        name: "NEX Wire (Non-root)",
+        game: "Free Fire",
+        platforms: ["Android", "iOS"],
+        platformsText: "Free Fire • Android, iOS",
+        needsCert: true,
+        recommended: false,
+        inStock: true,
+        art: { code: "NEX", c1: "#881337", c2: "#090a0f", accent: "#fb7185" },
+        description: "NEX Wire (Non-root) for Free Fire on Android and iOS with quick 1 Hour trial up to 30 Days.",
+        options: [
+          { label: "1 Hour", price: 2.50, days: null },
+          { label: "1 Day", price: 4.49, days: 1 },
+          { label: "7 Days", price: 9.99, days: 7 },
+          { label: "30 Days", price: 17.99, days: 30 }
+        ]
+      },
+
+      // 8 Ball Pool (9 mods)
+      {
+        id: "ninja-engine",
+        name: "Ninja Engine (Non-root & iOS)",
+        game: "8 Ball Pool",
+        platforms: ["Android", "iOS"],
+        platformsText: "8 Ball Pool • Android, iOS",
+        needsCert: true,
+        recommended: true,
+        inStock: true,
+        art: { code: "NINJA", c1: "#4c1d95", c2: "#090a0f", accent: "#c084fc" },
+        description: "Ninja Engine for 8 Ball Pool on Android (No Root) and iOS. Choose your platform and duration.",
+        options: [
+          { label: "3 Days / iOS", price: 8.99, days: 3 },
+          { label: "3 Days / Android (No Root)", price: 8.99, days: 3 },
+          { label: "7 Days / iOS", price: 12.19, days: 7 },
+          { label: "7 Days / Android (No Root)", price: 12.19, days: 7 },
+          { label: "30 Days / iOS", price: 20.00, days: 30 },
+          { label: "30 Days / Android (No Root)", price: 20.00, days: 30 }
+        ]
+      },
+      {
+        id: "eg-fluorite",
+        name: "EG Fluorite",
+        game: "8 Ball Pool",
+        platforms: ["iOS"],
+        platformsText: "8 Ball Pool • iOS",
+        needsCert: true,
+        recommended: true,
+        inStock: true,
+        art: { code: "EGF", c1: "#312e81", c2: "#090a0f", accent: "#a78bfa" },
+        description: "EG Fluorite for 8 Ball Pool on iOS. Includes 1 Day, 7 Days, 30 Days, LifeTime and Unlimited Keys 30 Days Access.",
+        options: [
+          { label: "1 Day", price: 3.99, days: 1 },
+          { label: "7 Days", price: 6.49, days: 7 },
+          { label: "30 Days", price: 11.49, days: 30 },
+          { label: "LifeTime", price: 24.99, days: null, customSub: "Permanent access" },
+          { label: "Unlimited Keys 30 Days Access", price: 73.00, originalPrice: 75.00, days: 30 }
+        ]
+      },
+      {
+        id: "lynx-android",
+        name: "Lynx (Non-root)",
+        game: "8 Ball Pool",
+        platforms: ["Android"],
+        platformsText: "8 Ball Pool • Android",
+        needsCert: false,
+        recommended: true,
+        inStock: true,
+        art: { code: "LYNX", c1: "#991b1b", c2: "#090a0f", accent: "#f87171" },
+        description: "Lynx (Non-root) for 8 Ball Pool on Android. Ultra-accurate guidelines and smooth prediction.",
+        options: [
+          { label: "1 Day - Android", price: 4.99, days: 1 },
+          { label: "3 Days - Android", price: 7.49, days: 3 },
+          { label: "7 Days - Android", price: 13.99, days: 7 },
+          { label: "15 Days - Android", price: 20.99, days: 15 },
+          { label: "30 Days - Android", price: 27.99, days: 30 }
+        ]
+      },
+      {
+        id: "eg-ninja",
+        name: "EG Ninja",
+        game: "8 Ball Pool",
+        platforms: ["iOS"],
+        platformsText: "8 Ball Pool • iOS",
+        needsCert: true,
+        recommended: true,
+        inStock: true,
+        art: { code: "EGN", c1: "#581c87", c2: "#090a0f", accent: "#d8b4fe" },
+        description: "EG Ninja for 8 Ball Pool on iOS. Fast injection and full cushion shot lines.",
+        options: [
+          { label: "1 Day", price: 3.99, days: 1 },
+          { label: "7 Days", price: 7.49, days: 7 },
+          { label: "30 Days", price: 13.99, days: 30 }
+        ]
+      },
+      {
+        id: "kos-non-root",
+        name: "K.O.S (Non-root)",
+        game: "8 Ball Pool",
+        platforms: ["Android"],
+        platformsText: "8 Ball Pool • Android",
+        needsCert: false,
+        recommended: true,
+        inStock: true,
+        art: { code: "KOS", c1: "#7f1d1d", c2: "#18181b", accent: "#facc15" },
+        description: "K.O.S (King of Shots) for 8 Ball Pool on Android. Choose between MOD or Virtual keys.",
+        options: [
+          { label: "1 Day [MOD]", price: 5.99, days: 1 },
+          { label: "1 Day [Virtual]", price: 5.99, days: 1 },
+          { label: "7 Days [MOD]", price: 10.99, days: 7 },
+          { label: "7 Days [Virtual]", price: 12.99, days: 7 },
+          { label: "15 Days [MOD]", price: 17.99, days: 15 },
+          { label: "15 Days [Virtual]", price: 19.99, days: 15 },
+          { label: "30 Days [MOD]", price: 22.49, days: 30 },
+          { label: "30 Days [Virtual]", price: 26.99, days: 30 }
+        ]
+      },
+      {
+        id: "lynx-ios",
+        name: "Lynx",
+        game: "8 Ball Pool",
+        platforms: ["iOS"],
+        platformsText: "8 Ball Pool • iOS",
+        needsCert: true,
+        recommended: true,
+        inStock: true,
+        art: { code: "LYNX", c1: "#881337", c2: "#090a0f", accent: "#fb7185" },
+        description: "Lynx iOS Edition for 8 Ball Pool. Requires an iOS signing certificate.",
+        options: [
+          { label: "1 Day (iOS)", price: 8.99, days: 1 },
+          { label: "7 Days (iOS)", price: 16.99, days: 7 },
+          { label: "30 Days (iOS)", price: 29.99, days: 30 }
+        ]
+      },
+      {
+        id: "amethyst-android",
+        name: "Amethyst (Non-root)",
+        game: "8 Ball Pool",
+        platforms: ["Android"],
+        platformsText: "8 Ball Pool • Android",
+        needsCert: false,
+        recommended: true,
+        inStock: true,
+        art: { code: "AMT", c1: "#4c1d95", c2: "#0f172a", accent: "#a855f7" },
+        description: "Amethyst (Non-root) for 8 Ball Pool on Android.",
+        options: [
+          { label: "1 Day (Android)", price: 4.99, days: 1 },
+          { label: "7 Days (Android)", price: 10.99, days: 7 },
+          { label: "30 Days (Android)", price: 19.99, days: 30 }
+        ]
+      },
+      {
+        id: "amethyst-ios",
+        name: "Amethyst",
+        game: "8 Ball Pool",
+        platforms: ["iOS"],
+        platformsText: "8 Ball Pool • iOS",
+        needsCert: true,
+        recommended: true,
+        inStock: true,
+        art: { code: "AMT", c1: "#6b21a8", c2: "#090a0f", accent: "#e879f9" },
+        description: "Amethyst for 8 Ball Pool on iOS. Requires a valid signing certificate.",
+        options: [
+          { label: "1 Day (iOS)", price: 5.99, days: 1 },
+          { label: "7 Days (iOS)", price: 12.99, days: 7 },
+          { label: "30 Days (iOS)", price: 22.99, days: 30 }
+        ]
+      },
+      {
+        id: "aim-x",
+        name: "Aim X (Non-root)",
+        game: "8 Ball Pool",
+        platforms: ["Android"],
+        platformsText: "8 Ball Pool • Android",
+        needsCert: false,
+        recommended: false,
+        inStock: true,
+        art: { code: "AIMX", c1: "#164e63", c2: "#090a0f", accent: "#22d3ee" },
+        description: "Aim X (Non-root) for 8 Ball Pool on Android. Crisp trajectory lines for bank and trick shots.",
+        options: [
+          { label: "1 Day", price: 4.50, days: 1 },
+          { label: "3 Days", price: 7.50, days: 3 },
+          { label: "7 Days", price: 10.99, days: 7 },
+          { label: "15 Days", price: 13.99, days: 15 },
+          { label: "30 Days", price: 16.99, days: 30 }
+        ]
+      }
+    ];
+
+    let selectedGame = "All";
+    let selectedPlatform = "All";
+    let onlyInStock = false;
+    let searchQuery = "";
+    let currentLang = "EN";
+    let currentMod = null;
+    let currentOptionIdx = 0;
+    let selectedPaymentMethod = "Paysafecard";
+
+    const modsListContainer = document.getElementById("modsListContainer");
+    const emptyState = document.getElementById("emptyState");
+    const activeCategoryTitle = document.getElementById("activeCategoryTitle");
+    const activeCategoryCount = document.getElementById("activeCategoryCount");
+    const searchInput = document.getElementById("searchInput");
+    const gameTabs = document.querySelectorAll(".game-tab");
+    const platTabs = document.querySelectorAll(".plat-tab");
+    const inStockToggle = document.getElementById("inStockToggle");
+    const resetAllFiltersBtn = document.getElementById("resetAllFiltersBtn");
+    const browseModsBtn = document.getElementById("browseModsBtn");
+    const logoResetBtn = document.getElementById("logoResetBtn");
+    const langToggleBtn = document.getElementById("langToggleBtn");
+    const currentLangLabel = document.getElementById("currentLangLabel");
+
+    const productDetailModal = document.getElementById("productDetailModal");
+    const backToModsBtn = document.getElementById("backToModsBtn");
+    const closeDetailBtn = document.getElementById("closeDetailBtn");
+    const detailBreadcrumbGame = document.getElementById("detailBreadcrumbGame");
+    const detailBreadcrumbName = document.getElementById("detailBreadcrumbName");
+    const detailBanner = document.getElementById("detailBanner");
+    const detailRecBadge = document.getElementById("detailRecBadge");
+    const detailTitle = document.getElementById("detailTitle");
+    const detailPlatformsLine = document.getElementById("detailPlatformsLine");
+    const detailIosBox = document.getElementById("detailIosBox");
+    const detailDescription = document.getElementById("detailDescription");
+    const chooseHowLongLabel = document.getElementById("chooseHowLongLabel");
+    const detailOptionsCount = document.getElementById("detailOptionsCount");
+    const detailOptionsGrid = document.getElementById("detailOptionsGrid");
+    const youPayLabel = document.getElementById("youPayLabel");
+    const detailTotalPrice = document.getElementById("detailTotalPrice");
+    const detailStrikePrice = document.getElementById("detailStrikePrice");
+    const detailSelectedLabel = document.getElementById("detailSelectedLabel");
+    const buyNowBtn = document.getElementById("buyNowBtn");
+
+    const checkoutModal = document.getElementById("checkoutModal");
+    const checkoutModalTitle = document.getElementById("checkoutModalTitle");
+    const checkoutFormStep = document.getElementById("checkoutFormStep");
+    const checkoutSuccessStep = document.getElementById("checkoutSuccessStep");
+    const closeCheckoutBtn = document.getElementById("closeCheckoutBtn");
+    const checkoutGameBadge = document.getElementById("checkoutGameBadge");
+    const checkoutProductSummary = document.getElementById("checkoutProductSummary");
+    const checkoutDurationText = document.getElementById("checkoutDurationText");
+    const checkoutPlatformText = document.getElementById("checkoutPlatformText");
+    const checkoutAmount = document.getElementById("checkoutAmount");
+    const buyerContactInput = document.getElementById("buyerContactInput");
+    const checkoutValidationMsg = document.getElementById("checkoutValidationMsg");
+    const paymentMethodNote = document.getElementById("paymentMethodNote");
+    const confirmOrderBtn = document.getElementById("confirmOrderBtn");
+    const confirmOrderLabel = document.getElementById("confirmOrderLabel");
+
+    const receiptOrderId = document.getElementById("receiptOrderId");
+    const receiptProduct = document.getElementById("receiptProduct");
+    const receiptMeta = document.getElementById("receiptMeta");
+    const receiptContact = document.getElementById("receiptContact");
+    const receiptMethod = document.getElementById("receiptMethod");
+    const receiptTotal = document.getElementById("receiptTotal");
+    const reopenWhatsappLink = document.getElementById("reopenWhatsappLink");
+    const doneCheckoutBtn = document.getElementById("doneCheckoutBtn");
+
+    const toastBox = document.getElementById("toastBox");
+    const toastTitle = document.getElementById("toastTitle");
+    const toastMsg = document.getElementById("toastMsg");
+    let toastTimer = null;
+
+    function showToast(title, message) {
+      toastTitle.textContent = title;
+      toastMsg.textContent = message;
+      toastBox.classList.remove("translate-y-24", "opacity-0");
+      toastBox.classList.add("translate-y-0", "opacity-100");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toastBox.classList.remove("translate-y-0", "opacity-100");
+        toastBox.classList.add("translate-y-24", "opacity-0");
+      }, 2800);
+    }
+
+    function getMinPrice(mod) {
+      return Math.min(...mod.options.map(o => o.price));
+    }
+
+    function formatOptionPerDay(opt) {
+      if (opt.customSub) return opt.customSub;
+      if (opt.days && opt.days > 0) {
+        return `€${(opt.price / opt.days).toFixed(2)} / day`;
+      }
+      return "Instant key";
+    }
+
+    function matchesFilters(mod) {
+      if (selectedGame !== "All" && mod.game !== selectedGame) return false;
+      if (selectedPlatform !== "All" && !mod.platforms.includes(selectedPlatform)) return false;
+      if (onlyInStock && !mod.inStock) return false;
+      if (searchQuery.trim() !== "") {
+        const q = searchQuery.trim().toLowerCase();
+        const inName = mod.name.toLowerCase().includes(q);
+        const inGame = mod.game.toLowerCase().includes(q);
+        const inPlats = mod.platformsText.toLowerCase().includes(q);
+        if (!inName && !inGame && !inPlats) return false;
+      }
+      return true;
+    }
+
+    function createModCard(mod) {
+      const minP = getMinPrice(mod);
+      const card = document.createElement("div");
+      card.className = "group rounded-2xl bg-kx-surface hover:bg-kx-surfaceHover border border-kx-border hover:border-indigo-500/40 p-3.5 sm:p-4 flex items-center gap-3.5 sm:gap-4 transition-all cursor-pointer";
+      card.addEventListener("click", () => openModDetail(mod.id));
+
+      const recBadgeHtml = mod.recommended
+        ? `<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-500/15 text-indigo-300 border border-indigo-500/20 w-fit mt-1.5">Recommended</span>`
+        : "";
+
+      const certLineHtml = mod.needsCert
+        ? `<div class="text-[11px] text-gray-500 mt-1">iOS needs a signing certificate</div>`
+        : "";
+
+      card.innerHTML = `
+        <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl overflow-hidden shrink-0 border border-white/10 bg-black">
+          ${getModArtwork(mod.art.code, mod.art.c1, mod.art.c2, mod.art.accent)}
+        </div>
+        <div class="flex-1 min-w-0">
+          <div class="flex items-start justify-between gap-2">
+            <h3 class="font-bold text-sm sm:text-base text-white group-hover:text-indigo-300 transition-colors truncate">
+              ${mod.name}
+            </h3>
+            <span class="text-gray-500 group-hover:text-white group-hover:translate-x-0.5 transition-all text-base shrink-0">›</span>
+          </div>
+          ${recBadgeHtml}
+          <div class="text-xs text-gray-400 mt-1.5 truncate">${mod.platformsText}</div>
+          ${certLineHtml}
+          <div class="text-xs sm:text-sm font-bold text-white mt-1.5">
+            <span class="text-gray-400 font-normal">from</span> €${minP.toFixed(2)}
+          </div>
+        </div>
+      `;
+      return card;
+    }
+
+    function renderCatalog() {
+      const filtered = MODS_CATALOG.filter(matchesFilters);
+      modsListContainer.innerHTML = "";
+
+      if (filtered.length === 0) {
+        emptyState.classList.remove("hidden");
+        activeCategoryTitle.textContent = selectedGame === "All" ? "All Mods" : selectedGame;
+        activeCategoryCount.textContent = "0 mods";
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+
+      const overallMin = Math.min(...filtered.map(getMinPrice));
+      activeCategoryTitle.textContent = selectedGame === "All" ? "All Mods" : selectedGame;
+      activeCategoryCount.textContent = `${filtered.length} ${filtered.length === 1 ? "mod" : "mods"}, from €${overallMin.toFixed(2)}`;
+
+      const gamesToRender = selectedGame === "All" ? ["Free Fire", "8 Ball Pool"] : [selectedGame];
+
+      gamesToRender.forEach(gameName => {
+        const gameMods = filtered.filter(m => m.game === gameName);
+        if (gameMods.length === 0) return;
+
+        const section = document.createElement("section");
+        const header = document.createElement("div");
+        header.className = "flex items-center justify-between mb-3";
+        header.innerHTML = `
+          <h2 class="text-lg sm:text-xl font-extrabold text-white tracking-tight">${gameName}</h2>
+          <span class="text-xs font-semibold text-gray-400">${gameMods.length} ${gameMods.length === 1 ? "mod" : "mods"}</span>
+        `;
+        section.appendChild(header);
+
+        const grid = document.createElement("div");
+        grid.className = "grid grid-cols-1 md:grid-cols-2 gap-3";
+        gameMods.forEach(mod => grid.appendChild(createModCard(mod)));
+        section.appendChild(grid);
+
+        modsListContainer.appendChild(section);
+      });
+    }
+
+    function openModDetail(modId) {
+      const mod = MODS_CATALOG.find(m => m.id === modId);
+      if (!mod) return;
+
+      currentMod = mod;
+      currentOptionIdx = 0;
+
+      detailBreadcrumbGame.textContent = mod.game;
+      detailBreadcrumbName.textContent = mod.name;
+      detailTitle.textContent = mod.name;
+      detailDescription.textContent = mod.description;
+
+      detailBanner.style.background = `linear-gradient(135deg, ${mod.art.c1}, ${mod.art.c2})`;
+      detailBanner.innerHTML = `
+        <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl overflow-hidden shadow-2xl border border-white/15">
+          ${getModArtwork(mod.art.code, mod.art.c1, mod.art.c2, mod.art.accent)}
+        </div>
+      `;
+
+      if (mod.recommended) {
+        detailRecBadge.classList.remove("hidden");
+      } else {
+        detailRecBadge.classList.add("hidden");
+      }
+
+      detailPlatformsLine.innerHTML = `
+        <span>📱</span>
+        <span>Runs on ${mod.platforms.join(" & ")}</span>
+      `;
+
+      if (mod.platforms.includes("iOS")) {
+        detailIosBox.classList.remove("hidden");
+      } else {
+        detailIosBox.classList.add("hidden");
+      }
+
+      detailOptionsCount.textContent = `${mod.options.length} ${mod.options.length === 1 ? "option" : "options"}`;
+      renderDetailOptions();
+      updateCheckoutSummary();
+
+      productDetailModal.classList.remove("hidden");
+      productDetailModal.scrollTop = 0;
+      document.body.style.overflow = "hidden";
+    }
+
+    function renderDetailOptions() {
+      if (!currentMod) return;
+      detailOptionsGrid.innerHTML = "";
+
+      currentMod.options.forEach((opt, idx) => {
+        const isSelected = idx === currentOptionIdx;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = isSelected
+          ? "p-3.5 sm:p-4 rounded-2xl bg-[#181d34] border-2 border-indigo-500 text-left transition-all cursor-pointer flex flex-col justify-between min-h-[96px]"
+          : "p-3.5 sm:p-4 rounded-2xl bg-kx-surface hover:bg-kx-surfaceHover border border-kx-border hover:border-gray-600 text-left transition-all cursor-pointer flex flex-col justify-between min-h-[96px]";
+
+        const subText = formatOptionPerDay(opt);
+        const strikeHtml = opt.originalPrice
+          ? `<span class="text-xs text-gray-500 line-through ml-1.5">€${opt.originalPrice.toFixed(2)}</span>`
+          : "";
+
+        btn.innerHTML = `
+          <div class="text-xs sm:text-sm font-semibold ${isSelected ? "text-white" : "text-gray-200"} leading-snug">
+            ${opt.label}
+          </div>
+          <div class="mt-2">
+            <div class="flex items-baseline">
+              <span class="text-lg sm:text-xl font-extrabold text-white">€${opt.price.toFixed(2)}</span>
+              ${strikeHtml}
+            </div>
+            <div class="text-[11px] text-gray-400 mt-0.5">${subText}</div>
+          </div>
+        `;
+
+        btn.addEventListener("click", () => {
+          currentOptionIdx = idx;
+          renderDetailOptions();
+          updateCheckoutSummary();
+        });
+
+        detailOptionsGrid.appendChild(btn);
+      });
+    }
+
+    function updateCheckoutSummary() {
+      if (!currentMod) return;
+      const opt = currentMod.options[currentOptionIdx];
+      detailTotalPrice.textContent = `€${opt.price.toFixed(2)}`;
+      if (opt.originalPrice) {
+        detailStrikePrice.textContent = `€${opt.originalPrice.toFixed(2)}`;
+        detailStrikePrice.classList.remove("hidden");
+      } else {
+        detailStrikePrice.classList.add("hidden");
+      }
+      detailSelectedLabel.textContent = `${opt.label} • ${currentMod.platforms.join(" / ")}`;
+    }
+
+    function closeModDetail() {
+      productDetailModal.classList.add("hidden");
+      document.body.style.overflow = "";
+    }
+
+    backToModsBtn.addEventListener("click", closeModDetail);
+    closeDetailBtn.addEventListener("click", closeModDetail);
+
+    const METHOD_NOTES = {
+      "Paysafecard": "Pay using a Paysafecard PIN code; send details via WhatsApp for fast confirmation.",
+      "Bank Transfer": "Fast verification via Bank Transfer; order details and timestamp are sent on WhatsApp."
+    };
+
+    function buildWhatsappUrl(message) {
+      const cleanNumber = String(WHATSAPP_NUMBER || "").replace(/\D/g, "");
+      const encodedMsg = encodeURIComponent(message);
+      if (cleanNumber.length >= 7) {
+        return `https://wa.me/${cleanNumber}/?text=${encodedMsg}`;
+      }
+      return `https://wa.me/?text=${encodedMsg}`;
+    }
+
+    function resetCheckoutModalState() {
+      checkoutFormStep.classList.remove("hidden");
+      checkoutSuccessStep.classList.add("hidden");
+      checkoutModalTitle.textContent = "Checkout & Payment";
+      checkoutValidationMsg.classList.add("hidden");
+      buyerContactInput.classList.remove("border-rose-500");
+      confirmOrderBtn.disabled = false;
+      confirmOrderLabel.textContent = "Continue to WhatsApp";
+    }
+
+    function openCheckoutModal() {
+      if (!currentMod) return;
+      const activeOpt = currentMod.options[currentOptionIdx];
+      resetCheckoutModalState();
+
+      checkoutGameBadge.textContent = currentMod.game;
+      checkoutProductSummary.textContent = currentMod.name;
+      checkoutDurationText.textContent = activeOpt.label;
+      checkoutPlatformText.textContent = currentMod.platforms.join(", ");
+      checkoutAmount.textContent = `€${activeOpt.price.toFixed(2)}`;
+
+      checkoutModal.classList.remove("hidden");
+      checkoutModal.classList.add("flex");
+      setTimeout(() => buyerContactInput.focus(), 50);
+    }
+
+    function closeCheckoutModal() {
+      checkoutModal.classList.add("hidden");
+      checkoutModal.classList.remove("flex");
+    }
+
+    buyNowBtn.addEventListener("click", openCheckoutModal);
+    closeCheckoutBtn.addEventListener("click", closeCheckoutModal);
+    doneCheckoutBtn.addEventListener("click", () => {
+      closeCheckoutModal();
+      closeModDetail();
+    });
+
+    document.querySelectorAll(".pay-method").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".pay-method").forEach(b => {
+          b.classList.remove("border-indigo-500", "bg-indigo-500/15");
+          b.classList.add("border-kx-border", "bg-[#0e1017]");
+          const labelSpan = b.querySelector("span:first-child");
+          if (labelSpan) {
+            labelSpan.classList.remove("font-bold", "text-white");
+            labelSpan.classList.add("font-semibold", "text-gray-200");
+          }
+        });
+        btn.classList.remove("border-kx-border", "bg-[#0e1017]");
+        btn.classList.add("border-indigo-500", "bg-indigo-500/15");
+        const activeLabelSpan = btn.querySelector("span:first-child");
+        if (activeLabelSpan) {
+          activeLabelSpan.classList.remove("font-semibold", "text-gray-200");
+          activeLabelSpan.classList.add("font-bold", "text-white");
+        }
+
+        selectedPaymentMethod = btn.getAttribute("data-method") || "Paysafecard";
+        paymentMethodNote.textContent = METHOD_NOTES[selectedPaymentMethod] || "";
+      });
+    });
+
+    buyerContactInput.addEventListener("input", () => {
+      if (buyerContactInput.value.trim().length > 0) {
+        checkoutValidationMsg.classList.add("hidden");
+        buyerContactInput.classList.remove("border-rose-500");
+      }
+    });
+
+    confirmOrderBtn.addEventListener("click", () => {
+      if (!currentMod) return;
+      const contact = buyerContactInput.value.trim();
+      if (!contact || contact.length < 2) {
+        checkoutValidationMsg.classList.remove("hidden");
+        buyerContactInput.classList.add("border-rose-500");
+        buyerContactInput.focus();
+        showToast("Missing contact", "Enter your email, username, or @Telegram.");
+        return;
+      }
+
+      const activeOpt = currentMod.options[currentOptionIdx];
+      const randomCode = Math.floor(100000 + Math.random() * 900000);
+      const orderId = `KXS-${randomCode}`;
+      const platformStr = currentMod.platforms.join(" / ");
+      const totalStr = `€${activeOpt.price.toFixed(2)}`;
+      const now = new Date();
+      const dateStr = now.toLocaleDateString("ro-RO");
+      const timeStr = now.toLocaleTimeString("ro-RO", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+
+      receiptOrderId.textContent = orderId;
+      receiptProduct.textContent = `${currentMod.name} (${currentMod.game})`;
+      receiptMeta.textContent = `${activeOpt.label} • ${platformStr}`;
+      receiptContact.textContent = contact;
+      receiptMethod.textContent = selectedPaymentMethod;
+      receiptTotal.textContent = totalStr;
+
+      const orderMessage = [
+        "KUANXSTORE (@kuanxsell) - New Order",
+        `Order ID: ${orderId}`,
+        `Date & Time: ${dateStr} ${timeStr}`,
+        `Game: ${currentMod.game}`,
+        `Mod: ${currentMod.name}`,
+        `Duration / Period: ${activeOpt.label}`,
+        `Platform: ${platformStr}`,
+        `Price: ${totalStr}`,
+        `Payment Method: ${selectedPaymentMethod}`,
+        `Delivery Contact: ${contact}`
+      ].join("\n");
+
+      const waUrl = buildWhatsappUrl(orderMessage);
+      reopenWhatsappLink.href = waUrl;
+
+      try {
+        window.open(waUrl, "_blank", "noopener,noreferrer");
+      } catch (err) {
+        // Fallback link remains available in the confirmation modal
+      }
+
+      checkoutFormStep.classList.add("hidden");
+      checkoutSuccessStep.classList.remove("hidden");
+      checkoutModalTitle.textContent = "Order Prepared";
+      showToast("WhatsApp Ready", `Order ${orderId} prefilled for +40 754 574 794.`);
+    });
+
+    gameTabs.forEach(tab => {
+      tab.addEventListener("click", () => {
+        gameTabs.forEach(t => {
+          t.classList.remove("bg-white", "text-black");
+          t.classList.add("bg-kx-pill", "text-gray-300", "border", "border-kx-border");
+        });
+        tab.classList.remove("bg-kx-pill", "text-gray-300", "border", "border-kx-border");
+        tab.classList.add("bg-white", "text-black");
+        selectedGame = tab.getAttribute("data-game");
+        renderCatalog();
+      });
+    });
+
+    platTabs.forEach(tab => {
+      tab.addEventListener("click", () => {
+        platTabs.forEach(t => {
+          t.classList.remove("bg-white", "text-black");
+          t.classList.add("bg-kx-pill", "text-gray-300", "border", "border-kx-border");
+        });
+        tab.classList.remove("bg-kx-pill", "text-gray-300", "border", "border-kx-border");
+        tab.classList.add("bg-white", "text-black");
+        selectedPlatform = tab.getAttribute("data-platform");
+        renderCatalog();
+      });
+    });
+
+    inStockToggle.addEventListener("click", () => {
+      onlyInStock = !onlyInStock;
+      if (onlyInStock) {
+        inStockToggle.classList.remove("bg-kx-pill", "text-gray-300", "border-kx-border");
+        inStockToggle.classList.add("bg-emerald-500/20", "text-emerald-300", "border-emerald-500/40");
+      } else {
+        inStockToggle.classList.remove("bg-emerald-500/20", "text-emerald-300", "border-emerald-500/40");
+        inStockToggle.classList.add("bg-kx-pill", "text-gray-300", "border-kx-border");
+      }
+      renderCatalog();
+    });
+
+    searchInput.addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderCatalog();
+    });
+
+    function resetFilters() {
+      selectedGame = "All";
+      selectedPlatform = "All";
+      onlyInStock = false;
+      searchQuery = "";
+      searchInput.value = "";
+      inStockToggle.classList.remove("bg-emerald-500/20", "text-emerald-300", "border-emerald-500/40");
+      inStockToggle.classList.add("bg-kx-pill", "text-gray-300", "border-kx-border");
+      gameTabs[0].click();
+      platTabs[0].click();
+    }
+
+    resetAllFiltersBtn.addEventListener("click", resetFilters);
+    logoResetBtn.addEventListener("click", () => {
+      closeModDetail();
+      resetFilters();
+    });
+    browseModsBtn.addEventListener("click", () => {
+      closeModDetail();
+      searchInput.focus();
+    });
+
+    langToggleBtn.addEventListener("click", () => {
+      currentLang = currentLang === "EN" ? "RO" : "EN";
+      currentLangLabel.textContent = currentLang;
+      searchInput.placeholder = currentLang === "EN" ? "Search mods" : "Caută moduri";
+      browseModsBtn.textContent = currentLang === "EN" ? "Browse mods" : "Vezi moduri";
+      chooseHowLongLabel.textContent = currentLang === "EN" ? "Choose how long" : "Alege durata";
+      youPayLabel.textContent = currentLang === "EN" ? "You pay" : "Total de plată";
+      buyNowBtn.textContent = currentLang === "EN" ? "Buy now" : "Cumpără acum";
+    });
+
+    renderCatalog();
+  </script>
 </body>
 </html>
